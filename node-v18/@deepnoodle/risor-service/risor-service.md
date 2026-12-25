@@ -1,0 +1,30 @@
+# @deepnoodle/risor-service
+
+> 标签: JavaScript
+
+## 简介
+
+Check, complete, hover, format and run Risor off the page's main thread
+
+## 官网
+
+- 官网：https://github.com/deepnoodle-ai/risor#readme
+- 源码仓库：git+https://github.com/deepnoodle-ai/risor.git
+- npm 页面：https://www.npmjs.com/package/@deepnoodle/risor-service
+
+## 历史版本号
+
+- 当前版本：3.0.0
+
+- 0.0.0-stage
+- 3.0.0
+- 3.0.0-alpha.1
+- 3.0.0-alpha.2
+- 3.0.0-rc.1
+- 3.0.0-rc.2
+- 3.0.0-rc.3
+
+## 获取地址
+
+- npm 安装：`npm install @deepnoodle/risor-service`
+- npm registry：https://registry.npmjs.org/@deepnoodle/risor-service

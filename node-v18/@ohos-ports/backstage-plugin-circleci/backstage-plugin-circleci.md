@@ -1,0 +1,25 @@
+# @ohos-ports/backstage-plugin-circleci
+
+> 标签: backstage, circleci
+
+## 简介
+
+A Backstage plugin that integrates towards Circle CI
+
+## 官网
+
+- 官网：https://backstage.io
+- 源码仓库：git+https://github.com/ohos-ports/ohos-ports.git
+- npm 页面：https://www.npmjs.com/package/@ohos-ports/backstage-plugin-circleci
+
+## 历史版本号
+
+- 当前版本：0.3.35-beta.1
+
+- 0.0.0-stage
+- 0.3.35-beta.1
+
+## 获取地址
+
+- npm 安装：`npm install @ohos-ports/backstage-plugin-circleci`
+- npm registry：https://registry.npmjs.org/@ohos-ports/backstage-plugin-circleci

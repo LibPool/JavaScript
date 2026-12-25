@@ -1,0 +1,29 @@
+# @pgedge/cli-linux-arm64
+
+> 标签: JavaScript
+
+## 简介
+
+The pgedge binary for linux arm64
+
+## 官网
+
+- 官网：https://github.com/pgEdge/pgedge-cli
+- 源码仓库：git+https://github.com/pgEdge/pgedge-cli.git
+- npm 页面：https://www.npmjs.com/package/@pgedge/cli-linux-arm64
+
+## 历史版本号
+
+- 当前版本：0.6.0-beta.2
+
+- 0.0.0-stage
+- 0.5.0-beta.3
+- 0.5.0-beta.4
+- 0.5.1-beta.1
+- 0.6.0-beta.1
+- 0.6.0-beta.2
+
+## 获取地址
+
+- npm 安装：`npm install @pgedge/cli-linux-arm64`
+- npm registry：https://registry.npmjs.org/@pgedge/cli-linux-arm64

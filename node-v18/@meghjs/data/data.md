@@ -1,0 +1,36 @@
+# @meghjs/data
+
+> 标签: database, fastify, knex, megh, orm, sql, typeorm, typescript
+
+## 简介
+
+TypeORM and Knex integration for Megh
+
+## 官网
+
+- 官网：https://meghjs.github.io/advanced/database
+- 源码仓库：git+https://github.com/meghjs/megh.git
+- npm 页面：https://www.npmjs.com/package/@meghjs/data
+
+## 历史版本号
+
+- 当前版本：0.7.2
+
+- 0.5.1
+- 0.5.2
+- 0.5.3
+- 0.5.4
+- 0.5.5
+- 0.6.0
+- 0.6.1
+- 0.6.3
+- 0.6.5
+- 0.7.0
+- 0.7.1
+- 0.7.2
+
+## 获取地址
+
+- npm 安装：`npm install @meghjs/data`
+- npm registry：https://registry.npmjs.org/@meghjs/data
+- Node 要求：>=22.0.0

@@ -1,0 +1,26 @@
+# @cel-script/explain
+
+> 标签: JavaScript
+
+## 简介
+
+Deterministic, template-based human-readable explanations of celscript zones
+
+## 官网
+
+- 官网：https://github.com/mike-north/celscript#readme
+- 源码仓库：git+https://github.com/mike-north/celscript.git
+- npm 页面：https://www.npmjs.com/package/@cel-script/explain
+
+## 历史版本号
+
+- 当前版本：0.3.0
+
+- 0.0.0-development.0
+- 0.0.0-stage
+- 0.3.0
+
+## 获取地址
+
+- npm 安装：`npm install @cel-script/explain`
+- npm registry：https://registry.npmjs.org/@cel-script/explain

@@ -1,0 +1,33 @@
+# @openwebclient/media-ads
+
+> 标签: JavaScript
+
+## 简介
+
+Opt-in VAST/VMAP/IMA/OMID/TrueX/SSAI/PAL client & server-side ad-insertion modules.
+
+## 官网
+
+- 官网：https://github.com/openwebclient/openwebclient#readme
+- 源码仓库：git+https://github.com/openwebclient/openwebclient.git
+- npm 页面：https://www.npmjs.com/package/@openwebclient/media-ads
+
+## 历史版本号
+
+- 当前版本：0.1.8
+
+- 0.0.0-stage
+- 0.1.0
+- 0.1.1
+- 0.1.2
+- 0.1.3
+- 0.1.4
+- 0.1.5
+- 0.1.6
+- 0.1.7
+- 0.1.8
+
+## 获取地址
+
+- npm 安装：`npm install @openwebclient/media-ads`
+- npm registry：https://registry.npmjs.org/@openwebclient/media-ads

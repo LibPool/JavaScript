@@ -1,0 +1,29 @@
+# @cordisjs/server-echo
+
+> 标签: component, cordis, echo, http, server, service, websocket
+
+## 简介
+
+Echo routes for @cordisjs/server
+
+## 官网
+
+- 官网：https://github.com/cordiverse/cordis
+- 源码仓库：git+https://github.com/cordiverse/cordis.git
+- npm 页面：https://www.npmjs.com/package/@cordisjs/server-echo
+
+## 历史版本号
+
+- 当前版本：2.0.0-rc.2
+
+- 0.0.0
+- 0.0.0-stage
+- 1.1.1
+- 2.0.0-rc.0
+- 2.0.0-rc.1
+- 2.0.0-rc.2
+
+## 获取地址
+
+- npm 安装：`npm install @cordisjs/server-echo`
+- npm registry：https://registry.npmjs.org/@cordisjs/server-echo

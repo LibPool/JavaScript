@@ -1,0 +1,28 @@
+# @deskmvc/db-valkey
+
+> 标签: JavaScript
+
+## 简介
+
+Valkey is an open-source, in-memory data store that supports data types such as lists, hashes, and streams. Use it for workloads such as caches, counters, and message queues. This plugin returns a connected Valkey client for use in the DeskMVC main proces
+
+## 官网
+
+- 官网：https://github.com/deskmvc/dev#readme
+- 源码仓库：git+https://github.com/deskmvc/dev.git
+- npm 页面：https://www.npmjs.com/package/@deskmvc/db-valkey
+
+## 历史版本号
+
+- 当前版本：0.18.0
+
+- 0.0.0-stage
+- 0.15.0
+- 0.16.0
+- 0.17.0
+- 0.18.0
+
+## 获取地址
+
+- npm 安装：`npm install @deskmvc/db-valkey`
+- npm registry：https://registry.npmjs.org/@deskmvc/db-valkey

@@ -1,0 +1,26 @@
+# @mrfentmen/crowberry-pick-guide-mcp
+
+> 标签: audit, crowberry, crowberry-pick, guide, mcp, model-context-protocol, pick
+
+## 简介
+
+Real local JSON analysis of crowberry pick guide in the Crowberry Pick lane. 25 MCP tools, no paywall.
+
+## 官网
+
+- 官网：https://github.com/mrfentmen/awesome-servers#readme
+- 源码仓库：git+https://github.com/mrfentmen/awesome-servers.git
+- npm 页面：https://www.npmjs.com/package/@mrfentmen/crowberry-pick-guide-mcp
+
+## 历史版本号
+
+- 当前版本：1.0.0
+
+- 0.0.0-stage
+- 1.0.0
+
+## 获取地址
+
+- npm 安装：`npm install @mrfentmen/crowberry-pick-guide-mcp`
+- npm registry：https://registry.npmjs.org/@mrfentmen/crowberry-pick-guide-mcp
+- Node 要求：>=18

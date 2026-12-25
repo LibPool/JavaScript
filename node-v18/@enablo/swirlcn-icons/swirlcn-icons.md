@@ -1,0 +1,33 @@
+# @enablo/swirlcn-icons
+
+> 标签: JavaScript
+
+## 简介
+
+Flip Swirl icons as tree-shakeable React 19 components.
+
+## 官网
+
+- 官网：https://github.com/Enablo/swirlcn#readme
+- 源码仓库：git+https://github.com/Enablo/swirlcn.git
+- npm 页面：https://www.npmjs.com/package/@enablo/swirlcn-icons
+
+## 历史版本号
+
+- 当前版本：0.7.5
+
+- 0.0.0-stage
+- 0.5.0
+- 0.5.1
+- 0.6.0
+- 0.7.0
+- 0.7.1
+- 0.7.2
+- 0.7.3
+- 0.7.4
+- 0.7.5
+
+## 获取地址
+
+- npm 安装：`npm install @enablo/swirlcn-icons`
+- npm registry：https://registry.npmjs.org/@enablo/swirlcn-icons

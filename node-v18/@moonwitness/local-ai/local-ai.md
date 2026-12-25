@@ -1,0 +1,23 @@
+# @moonwitness/local-ai
+
+> 标签: JavaScript
+
+## 简介
+
+Opt-in loopback-only local AI runtime contract
+
+## 官网
+
+- npm 页面：https://www.npmjs.com/package/@moonwitness/local-ai
+
+## 历史版本号
+
+- 当前版本：2.1.0-rc.2
+
+- 0.0.0-stage
+- 2.1.0-rc.2
+
+## 获取地址
+
+- npm 安装：`npm install @moonwitness/local-ai`
+- npm registry：https://registry.npmjs.org/@moonwitness/local-ai

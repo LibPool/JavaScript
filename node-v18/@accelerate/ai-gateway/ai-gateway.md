@@ -1,0 +1,25 @@
+# @accelerate/ai-gateway
+
+> 标签: JavaScript
+
+## 简介
+
+Route model aliases to ordered provider/model pairs; only explicitly retryable errors trigger fallback. Each attempt may incur provider charges.
+
+## 官网
+
+- 官网：https://github.com/archubbuck/accelerate#readme
+- 源码仓库：git+https://github.com/archubbuck/accelerate.git
+- npm 页面：https://www.npmjs.com/package/@accelerate/ai-gateway
+
+## 历史版本号
+
+- 当前版本：0.1.0
+
+- 0.0.0-stage
+- 0.1.0
+
+## 获取地址
+
+- npm 安装：`npm install @accelerate/ai-gateway`
+- npm registry：https://registry.npmjs.org/@accelerate/ai-gateway

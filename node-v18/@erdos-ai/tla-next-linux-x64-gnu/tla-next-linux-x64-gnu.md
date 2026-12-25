@@ -1,0 +1,26 @@
+# @erdos-ai/tla-next-linux-x64-gnu
+
+> 标签: JavaScript
+
+## 简介
+
+The native engine and tla-next binary of tla-next for Linux x64 with glibc
+
+## 官网
+
+- 官网：https://github.com/erdos-ai/tla-next#readme
+- 源码仓库：git+https://github.com/erdos-ai/tla-next.git
+- npm 页面：https://www.npmjs.com/package/@erdos-ai/tla-next-linux-x64-gnu
+
+## 历史版本号
+
+- 当前版本：0.5.0
+
+- 0.0.0-bootstrap
+- 0.0.0-stage
+- 0.5.0
+
+## 获取地址
+
+- npm 安装：`npm install @erdos-ai/tla-next-linux-x64-gnu`
+- npm registry：https://registry.npmjs.org/@erdos-ai/tla-next-linux-x64-gnu

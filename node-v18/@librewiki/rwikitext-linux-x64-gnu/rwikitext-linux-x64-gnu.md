@@ -1,0 +1,28 @@
+# @librewiki/rwikitext-linux-x64-gnu
+
+> 标签: converter, gfm, html, markdown, mediawiki, namumark, napi-rs, wikitext
+
+## 简介
+
+Node.js binding for rWikiText (MediaWiki wikitext, NamuMark, GFM, and HTML converter)
+
+## 官网
+
+- 官网：https://github.com/librewiki/rWikiText#readme
+- 源码仓库：git+https://github.com/librewiki/rWikiText.git
+- npm 页面：https://www.npmjs.com/package/@librewiki/rwikitext-linux-x64-gnu
+
+## 历史版本号
+
+- 当前版本：1.0.1
+
+- 0.0.0-stage
+- 0.1.0
+- 1.0.0
+- 1.0.1
+
+## 获取地址
+
+- npm 安装：`npm install @librewiki/rwikitext-linux-x64-gnu`
+- npm registry：https://registry.npmjs.org/@librewiki/rwikitext-linux-x64-gnu
+- Node 要求：>= 18

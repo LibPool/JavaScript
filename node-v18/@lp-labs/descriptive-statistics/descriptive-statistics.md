@@ -1,0 +1,24 @@
+# @lp-labs/descriptive-statistics
+
+> 标签: JavaScript
+
+## 简介
+
+Bounded finite descriptive statistics using Welford moments and exact sorted quantiles.
+
+## 官网
+
+- npm 页面：https://www.npmjs.com/package/@lp-labs/descriptive-statistics
+
+## 历史版本号
+
+- 当前版本：0.1.0
+
+- 0.0.0-stage
+- 0.1.0
+
+## 获取地址
+
+- npm 安装：`npm install @lp-labs/descriptive-statistics`
+- npm registry：https://registry.npmjs.org/@lp-labs/descriptive-statistics
+- Node 要求：>=18

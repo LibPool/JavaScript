@@ -1,0 +1,27 @@
+# @mdast2pdf/chartjs-node
+
+> 标签: canvas, chartjs, charts, m2p, markdown, md2pdf, mdast, mdast2pdf, nodejs, pdf, typescript, typst, unified, unist
+
+## 简介
+
+Server-side Node.js Chart.js plugin for @m2p/core powered by @napi-rs/canvas and smol-toml. Renders JSON and TOML Chart.js configs to high-DPI PNG images with zero DOM or Puppeteer overhead.
+
+## 官网
+
+- 官网：https://github.com/md2pdf/md2pdf/blob/main/packages/chartjs-node/README.md
+- 源码仓库：git+https://github.com/md2pdf/md2pdf.git
+- npm 页面：https://www.npmjs.com/package/@mdast2pdf/chartjs-node
+
+## 历史版本号
+
+- 当前版本：0.1.2
+
+- 0.0.0-stage
+- 0.1.0
+- 0.1.1
+- 0.1.2
+
+## 获取地址
+
+- npm 安装：`npm install @mdast2pdf/chartjs-node`
+- npm registry：https://registry.npmjs.org/@mdast2pdf/chartjs-node
