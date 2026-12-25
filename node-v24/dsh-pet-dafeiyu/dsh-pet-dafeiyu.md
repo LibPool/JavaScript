@@ -1,0 +1,26 @@
+# dsh-pet-dafeiyu
+
+> 标签: deepseek-harness, desktop-pet, dsh, dsh-plugin, fairy, mascot, pet
+
+## 简介
+
+DSH 桌宠 fairy：一只会看你的眼睛 — 随模型输出垂眼皮、扫描、花屏，可拖动、5 套配色
+
+## 官网
+
+- 官网：https://github.com/SPECIALLOVE96/Fairy#readme
+- 源码仓库：git+https://github.com/SPECIALLOVE96/Fairy.git
+- npm 页面：https://www.npmjs.com/package/dsh-pet-dafeiyu
+
+## 历史版本号
+
+- 当前版本：0.2.0
+
+- 0.0.0-stage
+- 0.1.0
+- 0.2.0
+
+## 获取地址
+
+- npm 安装：`npm install dsh-pet-dafeiyu`
+- npm registry：https://registry.npmjs.org/dsh-pet-dafeiyu

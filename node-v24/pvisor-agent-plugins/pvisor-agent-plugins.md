@@ -1,0 +1,27 @@
+# pvisor-agent-plugins
+
+> 标签: codex, dsh-plugin, pi-package, pvisor, sandbox
+
+## 简介
+
+Task-level pVisor staging adapters for Pi, DSH and Codex
+
+## 官网
+
+- 官网：https://deeplink-org.github.io/pvisor/guides/agents/plugins/
+- 源码仓库：git+https://github.com/DeepLink-org/pvisor.git
+- npm 页面：https://www.npmjs.com/package/pvisor-agent-plugins
+
+## 历史版本号
+
+- 当前版本：0.1.1
+
+- 0.0.0-stage
+- 0.1.0
+- 0.1.1
+
+## 获取地址
+
+- npm 安装：`npm install pvisor-agent-plugins`
+- npm registry：https://registry.npmjs.org/pvisor-agent-plugins
+- Node 要求：>=22.19.0

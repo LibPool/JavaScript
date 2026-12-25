@@ -1,0 +1,27 @@
+# @tejl/dctx
+
+> 标签: JavaScript
+
+## 简介
+
+Transport-only Node.js client for the dctx engine RPC and CLI
+
+## 官网
+
+- 官网：https://www.dctx.internet.technology
+- 源码仓库：git+https://github.com/Eris-Margeta/dctx.git
+- npm 页面：https://www.npmjs.com/package/@tejl/dctx
+
+## 历史版本号
+
+- 当前版本：1.3.2
+
+- 0.0.0-stage
+- 1.3.1
+- 1.3.2
+
+## 获取地址
+
+- npm 安装：`npm install @tejl/dctx`
+- npm registry：https://registry.npmjs.org/@tejl/dctx
+- Node 要求：>=18

@@ -1,0 +1,26 @@
+# khfind
+
+> 标签: cambodia, cambodian, fuzzy-search, khmer, khmerglish, nlp, normalization, phonetic, romanization, search, typescript, unicode
+
+## 简介
+
+Search Khmer by sound: find ភ្នំពេញ by typing "pnom pen". Fuzzy search for lists, text and documents, plus Khmer text tools. No dependencies.
+
+## 官网
+
+- 官网：https://github.com/MoriartyPuth/khfind#readme
+- 源码仓库：git+https://github.com/MoriartyPuth/khfind.git
+- npm 页面：https://www.npmjs.com/package/khfind
+
+## 历史版本号
+
+- 当前版本：1.0.0
+
+- 0.0.0-stage
+- 1.0.0
+
+## 获取地址
+
+- npm 安装：`npm install khfind`
+- npm registry：https://registry.npmjs.org/khfind
+- Node 要求：>=18

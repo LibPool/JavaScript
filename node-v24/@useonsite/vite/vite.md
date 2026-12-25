@@ -1,0 +1,33 @@
+# @useonsite/vite
+
+> 标签: ai, claude, design, react, vite, vite-plugin
+
+## 简介
+
+Onsite: design in your running app. The Vite plugin.
+
+## 官网
+
+- 官网：https://github.com/victorfrederiknielsen/onsite#readme
+- 源码仓库：git+https://github.com/victorfrederiknielsen/onsite.git
+- npm 页面：https://www.npmjs.com/package/@useonsite/vite
+
+## 历史版本号
+
+- 当前版本：0.1.8
+
+- 0.0.0-stage
+- 0.1.0
+- 0.1.1
+- 0.1.2
+- 0.1.3
+- 0.1.4
+- 0.1.6
+- 0.1.7
+- 0.1.8
+
+## 获取地址
+
+- npm 安装：`npm install @useonsite/vite`
+- npm registry：https://registry.npmjs.org/@useonsite/vite
+- Node 要求：^22.18.0 || >=24.11.0

@@ -1,0 +1,29 @@
+# @webship.co/workspace-shopware
+
+> 标签: JavaScript
+
+## 简介
+
+Shopware for Webship Workspace: the builder (`cmd-shopware-project.sh`, a shop of the open-source e-commerce platform, its Community Edition, from the production template it pins, on nginx, PHP and MariaDB in production mode with a worker for its message
+
+## 官网
+
+- 官网：https://github.com/webship/workspace-shopware#readme
+- 源码仓库：git+https://github.com/webship/workspace-shopware.git
+- npm 页面：https://www.npmjs.com/package/@webship.co/workspace-shopware
+
+## 历史版本号
+
+- 当前版本：1.0.3
+
+- 0.0.0-stage
+- 1.0.0
+- 1.0.1
+- 1.0.2
+- 1.0.3
+
+## 获取地址
+
+- npm 安装：`npm install @webship.co/workspace-shopware`
+- npm registry：https://registry.npmjs.org/@webship.co/workspace-shopware
+- Node 要求：>=24
