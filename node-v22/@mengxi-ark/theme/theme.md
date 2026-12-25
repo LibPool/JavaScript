@@ -1,0 +1,25 @@
+# @mengxi-ark/theme
+
+> 标签: JavaScript
+
+## 简介
+
+@mengxi-ark/theme - JavaScript library from npm
+
+## 官网
+
+- 源码仓库：git+https://github.com/MengXi-Studio/mengxi-ark.git
+- npm 页面：https://www.npmjs.com/package/@mengxi-ark/theme
+
+## 历史版本号
+
+- 当前版本：1.0.0-beta.3
+
+- 1.0.0-beta.1
+- 1.0.0-beta.2
+- 1.0.0-beta.3
+
+## 获取地址
+
+- npm 安装：`npm install @mengxi-ark/theme`
+- npm registry：https://registry.npmjs.org/@mengxi-ark/theme

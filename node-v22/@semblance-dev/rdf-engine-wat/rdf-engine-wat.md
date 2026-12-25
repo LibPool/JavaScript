@@ -1,0 +1,25 @@
+# @semblance-dev/rdf-engine-wat
+
+> 标签: rdf, semblance, sparql, webassembly
+
+## 简介
+
+Semblance's SPARQL engine, written in WebAssembly text: the build @semblance-dev/semblance's wat store runs
+
+## 官网
+
+- 官网：https://semblance.dev
+- 源码仓库：git+https://github.com/inferal-oss/semblance.git
+- npm 页面：https://www.npmjs.com/package/@semblance-dev/rdf-engine-wat
+
+## 历史版本号
+
+- 当前版本：0.1.0
+
+- 0.0.0-stage
+- 0.1.0
+
+## 获取地址
+
+- npm 安装：`npm install @semblance-dev/rdf-engine-wat`
+- npm registry：https://registry.npmjs.org/@semblance-dev/rdf-engine-wat

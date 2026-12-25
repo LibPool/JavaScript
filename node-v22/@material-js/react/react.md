@@ -1,0 +1,25 @@
+# @material-js/react
+
+> 标签: material, material-design, material-web, md3, react, web-components
+
+## 简介
+
+React wrappers for Material Web (@material/web) components
+
+## 官网
+
+- 官网：https://github.com/alMukaafih/material-js#readme
+- 源码仓库：git+https://github.com/alMukaafih/material-js.git
+- npm 页面：https://www.npmjs.com/package/@material-js/react
+
+## 历史版本号
+
+- 当前版本：1.0.0
+
+- 0.0.0-stage
+- 1.0.0
+
+## 获取地址
+
+- npm 安装：`npm install @material-js/react`
+- npm registry：https://registry.npmjs.org/@material-js/react

@@ -1,0 +1,31 @@
+# @nifrajs/node-engine-win32-x64
+
+> 标签: native, nifra, node-engine, prebuilt, win32-x64
+
+## 简介
+
+Prebuilt native binary for @nifrajs/node-engine (win32-x64).
+
+## 官网
+
+- 官网：https://github.com/nifrajs/nifra#readme
+- 源码仓库：git+https://github.com/nifrajs/nifra.git
+- npm 页面：https://www.npmjs.com/package/@nifrajs/node-engine-win32-x64
+
+## 历史版本号
+
+- 当前版本：5.21.0
+
+- 0.0.0
+- 0.0.0-stage
+- 5.18.0
+- 5.18.1
+- 5.19.0
+- 5.20.0
+- 5.21.0
+
+## 获取地址
+
+- npm 安装：`npm install @nifrajs/node-engine-win32-x64`
+- npm registry：https://registry.npmjs.org/@nifrajs/node-engine-win32-x64
+- Node 要求：>=22

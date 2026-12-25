@@ -1,0 +1,26 @@
+# @mrfentmen/knitting-needle-types-guide-plan-mcp
+
+> 标签: audit, guide, knitting-and-sewing, mcp, model-context-protocol, needle, types
+
+## 简介
+
+Real local JSON analysis of needle types guide in the Knitting and Sewing lane. 25 MCP tools, no paywall.
+
+## 官网
+
+- 官网：https://github.com/mrfentmen/awesome-servers#readme
+- 源码仓库：git+https://github.com/mrfentmen/awesome-servers.git
+- npm 页面：https://www.npmjs.com/package/@mrfentmen/knitting-needle-types-guide-plan-mcp
+
+## 历史版本号
+
+- 当前版本：1.0.0
+
+- 0.0.0-stage
+- 1.0.0
+
+## 获取地址
+
+- npm 安装：`npm install @mrfentmen/knitting-needle-types-guide-plan-mcp`
+- npm registry：https://registry.npmjs.org/@mrfentmen/knitting-needle-types-guide-plan-mcp
+- Node 要求：>=18

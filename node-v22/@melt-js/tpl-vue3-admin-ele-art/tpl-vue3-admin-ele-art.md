@@ -1,0 +1,29 @@
+# @melt-js/tpl-vue3-admin-ele-art
+
+> 标签: admin, art-design-pro, element-plus, hel-micro, tailwindcss, vite, vue3
+
+## 简介
+
+由 art-design-pro 拆出的 Vue 3 + Element Plus 后台模板，公共组件（表格 / 表单 / 图表 / 布局部件）改为从 comps-art 远程加载
+
+## 官网
+
+- 官网：https://github.com/Daymychen/art-design-pro
+- npm 页面：https://www.npmjs.com/package/@melt-js/tpl-vue3-admin-ele-art
+
+## 历史版本号
+
+- 当前版本：2026.11.16-1
+
+- 0.0.0-stage
+- 2026.11.16
+- 2026.11.16-1
+- 2026.11.7-2
+- 2026.11.7-3
+- 2026.11.8
+
+## 获取地址
+
+- npm 安装：`npm install @melt-js/tpl-vue3-admin-ele-art`
+- npm registry：https://registry.npmjs.org/@melt-js/tpl-vue3-admin-ele-art
+- Node 要求：>=20.19.0

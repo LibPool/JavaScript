@@ -1,0 +1,25 @@
+# @voxslopuli/beans-cli-win32-x64
+
+> 标签: JavaScript
+
+## 简介
+
+beans CLI binary (win32-x64) for @voxslopuli/beans-mcp
+
+## 官网
+
+- 官网：https://github.com/hmans/beans#readme
+- 源码仓库：git+https://github.com/hmans/beans.git
+- npm 页面：https://www.npmjs.com/package/@voxslopuli/beans-cli-win32-x64
+
+## 历史版本号
+
+- 当前版本：0.4.2
+
+- 0.0.0-stage
+- 0.4.2
+
+## 获取地址
+
+- npm 安装：`npm install @voxslopuli/beans-cli-win32-x64`
+- npm registry：https://registry.npmjs.org/@voxslopuli/beans-cli-win32-x64

@@ -1,0 +1,30 @@
+# @nuxt-atelier/ai
+
+> 标签: JavaScript
+
+## 简介
+
+Provider-agnostic AI assist adapter for Nuxt Atelier
+
+## 官网
+
+- 官网：https://nuxt-atelier.anorebel.net
+- 源码仓库：git+https://github.com/AnoRebel/nuxt-atelier.git
+- npm 页面：https://www.npmjs.com/package/@nuxt-atelier/ai
+
+## 历史版本号
+
+- 当前版本：0.1.5
+
+- 0.0.0-stage
+- 0.1.0
+- 0.1.1
+- 0.1.2
+- 0.1.3
+- 0.1.4
+- 0.1.5
+
+## 获取地址
+
+- npm 安装：`npm install @nuxt-atelier/ai`
+- npm registry：https://registry.npmjs.org/@nuxt-atelier/ai

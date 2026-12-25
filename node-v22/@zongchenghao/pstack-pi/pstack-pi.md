@@ -1,0 +1,26 @@
+# @zongchenghao/pstack-pi
+
+> 标签: pi-package, poteto-mode, pstack, skills, subagents
+
+## 简介
+
+Lauren Tan's pstack (cursor/plugins/pstack) as a native Pi package: skills, playbooks, role agents, adapter, and an upstream-sync skill.
+
+## 官网
+
+- 官网：https://github.com/playmaker/pstack-pi#readme
+- 源码仓库：git+https://github.com/playmaker/pstack-pi.git
+- npm 页面：https://www.npmjs.com/package/@zongchenghao/pstack-pi
+
+## 历史版本号
+
+- 当前版本：0.1.0
+
+- 0.0.0-stage
+- 0.1.0
+
+## 获取地址
+
+- npm 安装：`npm install @zongchenghao/pstack-pi`
+- npm registry：https://registry.npmjs.org/@zongchenghao/pstack-pi
+- Node 要求：>=20

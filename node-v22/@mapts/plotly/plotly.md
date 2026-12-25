@@ -1,0 +1,25 @@
+# @mapts/plotly
+
+> 标签: chart, downsampling, lod, m4, pan, plotly, time-series, timeseries, zoom
+
+## 简介
+
+Plotly adapter for @mapts/core.
+
+## 官网
+
+- 官网：https://github.com/sim-san/mapts#readme
+- 源码仓库：git+https://github.com/sim-san/mapts.git
+- npm 页面：https://www.npmjs.com/package/@mapts/plotly
+
+## 历史版本号
+
+- 当前版本：0.1.0
+
+- 0.0.0-stage
+- 0.1.0
+
+## 获取地址
+
+- npm 安装：`npm install @mapts/plotly`
+- npm registry：https://registry.npmjs.org/@mapts/plotly

@@ -1,0 +1,28 @@
+# blueprintsjs
+
+> 标签: blueprints, diagram, flow-based-programming, graph, low-code, node-editor, node-graph, visual-scripting
+
+## 简介
+
+Node graphs (blueprints) as plain JSON: model, JSON Schema and constructor, editing model, and the contracts for component plugins and renderers. No DOM, no dependencies.
+
+## 官网
+
+- 官网：https://github.com/shibisty/blueprintsjs/tree/master/packages/core#readme
+- 源码仓库：git+https://github.com/shibisty/blueprintsjs.git
+- npm 页面：https://www.npmjs.com/package/blueprintsjs
+
+## 历史版本号
+
+- 当前版本：1.0.0
+
+- 0.0.0-stage
+- 0.2.0
+- 0.3.0
+- 1.0.0
+
+## 获取地址
+
+- npm 安装：`npm install blueprintsjs`
+- npm registry：https://registry.npmjs.org/blueprintsjs
+- Node 要求：>=18

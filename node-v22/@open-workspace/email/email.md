@@ -1,0 +1,35 @@
+# @open-workspace/email
+
+> 标签: alchemy, cloudflare, email, jmap, self-hosted, workers
+
+## 简介
+
+Team mail for OpenWorkspace: personal and shared inboxes, mailing lists, previews, safety, and AI.
+
+## 官网
+
+- 官网：https://openworkspace.dev
+- 源码仓库：git+https://github.com/iivankin/openworkspace.git
+- npm 页面：https://www.npmjs.com/package/@open-workspace/email
+
+## 历史版本号
+
+- 当前版本：0.10.4
+
+- 0.6.3
+- 0.6.4
+- 0.6.5
+- 0.6.6
+- 0.7.0
+- 0.7.1
+- 0.7.2
+- 0.7.3
+- 0.7.4
+- 0.7.5
+- 0.8.0
+- 0.9.0
+
+## 获取地址
+
+- npm 安装：`npm install @open-workspace/email`
+- npm registry：https://registry.npmjs.org/@open-workspace/email

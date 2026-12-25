@@ -1,0 +1,32 @@
+# @uapkg/script-runner
+
+> 标签: JavaScript
+
+## 简介
+
+Run user-defined uapkg scripts through a configured shell.
+
+## 官网
+
+- 源码仓库：https://github.com/uapkg/uapkg.git
+- npm 页面：https://www.npmjs.com/package/@uapkg/script-runner
+
+## 历史版本号
+
+- 当前版本：1.11.4
+
+- 0.0.0-stage
+- 1.10.0
+- 1.10.1
+- 1.10.2
+- 1.11.0
+- 1.11.1
+- 1.11.2
+- 1.11.3
+- 1.11.4
+
+## 获取地址
+
+- npm 安装：`npm install @uapkg/script-runner`
+- npm registry：https://registry.npmjs.org/@uapkg/script-runner
+- Node 要求：>=22

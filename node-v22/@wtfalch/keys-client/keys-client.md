@@ -1,0 +1,26 @@
+# @wtfalch/keys-client
+
+> 标签: JavaScript
+
+## 简介
+
+Typed HTTP client for the keys service a company data host mounts.
+
+## 官网
+
+- 官网：https://github.com/wtfalch/keys#readme
+- 源码仓库：git+https://github.com/wtfalch/keys.git
+- npm 页面：https://www.npmjs.com/package/@wtfalch/keys-client
+
+## 历史版本号
+
+- 当前版本：0.1.0
+
+- 0.0.0-stage
+- 0.1.0
+
+## 获取地址
+
+- npm 安装：`npm install @wtfalch/keys-client`
+- npm registry：https://registry.npmjs.org/@wtfalch/keys-client
+- Node 要求：>=22.0.0

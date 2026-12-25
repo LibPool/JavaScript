@@ -1,0 +1,31 @@
+# @microsoft/fast-build-darwin-x64
+
+> 标签: JavaScript
+
+## 简介
+
+FAST Build native renderer for macOS x64.
+
+## 官网
+
+- 官网：https://github.com/microsoft/fast#readme
+- 源码仓库：git+https://github.com/microsoft/fast.git
+- npm 页面：https://www.npmjs.com/package/@microsoft/fast-build-darwin-x64
+
+## 历史版本号
+
+- 当前版本：0.25.0
+
+- 0.0.0-stage
+- 0.22.0
+- 0.23.0
+- 0.23.1
+- 0.24.0
+- 0.24.1
+- 0.25.0
+
+## 获取地址
+
+- npm 安装：`npm install @microsoft/fast-build-darwin-x64`
+- npm registry：https://registry.npmjs.org/@microsoft/fast-build-darwin-x64
+- Node 要求：>=22.18.0
