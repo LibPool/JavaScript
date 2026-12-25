@@ -1,0 +1,36 @@
+# @agentpos/policy
+
+> 标签: JavaScript
+
+## 简介
+
+AgentPOS merchant policy engine: verifiable rules a merchant sets over agentic sales, evaluated before quoting and again before settling.
+
+## 官网
+
+- 官网：https://agentposhq.com
+- 源码仓库：git+https://github.com/NovaCorpAI/agentpos.git
+- npm 页面：https://www.npmjs.com/package/@agentpos/policy
+
+## 历史版本号
+
+- 当前版本：0.1.11
+
+- 0.1.0
+- 0.1.1
+- 0.1.10
+- 0.1.11
+- 0.1.2
+- 0.1.3
+- 0.1.4
+- 0.1.5
+- 0.1.6
+- 0.1.7
+- 0.1.8
+- 0.1.9
+
+## 获取地址
+
+- npm 安装：`npm install @agentpos/policy`
+- npm registry：https://registry.npmjs.org/@agentpos/policy
+- Node 要求：>=22.5

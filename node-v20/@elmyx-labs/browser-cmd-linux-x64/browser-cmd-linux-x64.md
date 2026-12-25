@@ -1,0 +1,27 @@
+# @elmyx-labs/browser-cmd-linux-x64
+
+> 标签: JavaScript
+
+## 简介
+
+The browser-cmd binary for linux x64; install @elmyx-labs/browser-cmd instead.
+
+## 官网
+
+- 官网：https://github.com/elmyx-labs/browser-cmd#readme
+- 源码仓库：git+https://github.com/elmyx-labs/browser-cmd.git
+- npm 页面：https://www.npmjs.com/package/@elmyx-labs/browser-cmd-linux-x64
+
+## 历史版本号
+
+- 当前版本：0.3.2
+
+- 0.0.0-stage
+- 0.3.0
+- 0.3.1
+- 0.3.2
+
+## 获取地址
+
+- npm 安装：`npm install @elmyx-labs/browser-cmd-linux-x64`
+- npm registry：https://registry.npmjs.org/@elmyx-labs/browser-cmd-linux-x64

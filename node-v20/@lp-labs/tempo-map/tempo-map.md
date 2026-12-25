@@ -1,0 +1,24 @@
+# @lp-labs/tempo-map
+
+> 标签: JavaScript
+
+## 简介
+
+Copied piecewise-constant tempo maps with beat/time inverse lookup.
+
+## 官网
+
+- npm 页面：https://www.npmjs.com/package/@lp-labs/tempo-map
+
+## 历史版本号
+
+- 当前版本：0.1.0
+
+- 0.0.0-stage
+- 0.1.0
+
+## 获取地址
+
+- npm 安装：`npm install @lp-labs/tempo-map`
+- npm registry：https://registry.npmjs.org/@lp-labs/tempo-map
+- Node 要求：>=18

@@ -1,0 +1,27 @@
+# @citolab/pci-flowchart
+
+> 标签: algorithm, decision-tree, flowchart, pci, portable-custom-interaction, process, qti, qti3, tspci
+
+## 简介
+
+build or complete a flowchart: put cards in order, fill the slots of a partial chart, or build freely; the PCI scores the graph layout independently
+
+## 官网
+
+- 官网：https://github.com/Citolab/tspci-examples#readme
+- 源码仓库：git+https://github.com/Citolab/tspci-examples.git
+- npm 页面：https://www.npmjs.com/package/@citolab/pci-flowchart
+
+## 历史版本号
+
+- 当前版本：1.0.0-alpha.3
+
+- 0.0.0-stage
+- 1.0.0-alpha.1
+- 1.0.0-alpha.2
+- 1.0.0-alpha.3
+
+## 获取地址
+
+- npm 安装：`npm install @citolab/pci-flowchart`
+- npm registry：https://registry.npmjs.org/@citolab/pci-flowchart

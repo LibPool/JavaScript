@@ -1,0 +1,25 @@
+# @mice-ai/cosmokit
+
+> 标签: JavaScript
+
+## 简介
+
+A collection of common utilities
+
+## 官网
+
+- 官网：https://github.com/Jdave211/mice#readme
+- 源码仓库：git+https://github.com/Jdave211/mice.git
+- npm 页面：https://www.npmjs.com/package/@mice-ai/cosmokit
+
+## 历史版本号
+
+- 当前版本：1.10.0-alpha.3
+
+- 0.0.0-stage
+- 1.10.0-alpha.3
+
+## 获取地址
+
+- npm 安装：`npm install @mice-ai/cosmokit`
+- npm registry：https://registry.npmjs.org/@mice-ai/cosmokit

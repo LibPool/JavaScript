@@ -1,0 +1,25 @@
+# @ecmaos-apps/cmatrix
+
+> 标签: cmatrix, ecmaos, wasm
+
+## 简介
+
+cmatrix, the falling characters of The Matrix, with ncurses
+
+## 官网
+
+- 官网：https://github.com/abishekvashok/cmatrix
+- 源码仓库：git+https://github.com/ecmaos/ecmaos.git
+- npm 页面：https://www.npmjs.com/package/@ecmaos-apps/cmatrix
+
+## 历史版本号
+
+- 当前版本：2.0.0-ecmaos.1
+
+- 0.0.0-stage
+- 2.0.0-ecmaos.1
+
+## 获取地址
+
+- npm 安装：`npm install @ecmaos-apps/cmatrix`
+- npm registry：https://registry.npmjs.org/@ecmaos-apps/cmatrix

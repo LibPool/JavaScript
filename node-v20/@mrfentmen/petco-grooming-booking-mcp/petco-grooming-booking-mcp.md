@@ -1,0 +1,26 @@
+# @mrfentmen/petco-grooming-booking-mcp
+
+> 标签: audit, booking, grooming, mcp, model-context-protocol, petco, petco-grooming
+
+## 简介
+
+Real local JSON analysis of petco grooming booking in the Petco Grooming lane. 25 MCP tools, no paywall.
+
+## 官网
+
+- 官网：https://github.com/mrfentmen/awesome-servers#readme
+- 源码仓库：git+https://github.com/mrfentmen/awesome-servers.git
+- npm 页面：https://www.npmjs.com/package/@mrfentmen/petco-grooming-booking-mcp
+
+## 历史版本号
+
+- 当前版本：1.0.0
+
+- 0.0.0-stage
+- 1.0.0
+
+## 获取地址
+
+- npm 安装：`npm install @mrfentmen/petco-grooming-booking-mcp`
+- npm registry：https://registry.npmjs.org/@mrfentmen/petco-grooming-booking-mcp
+- Node 要求：>=18

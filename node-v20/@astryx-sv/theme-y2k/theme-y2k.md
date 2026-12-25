@@ -1,0 +1,28 @@
+# @astryx-sv/theme-y2k
+
+> 标签: astryx, astryx-svelte, css, dark-mode, design-system, design-tokens, lime, pink, playful, retro, stylex, svelte, svelte-5, svelte5, sveltekit, theme, themes, theming, ui, y2k
+
+## 简介
+
+Y2K theme for astryx-svelte — hot pinks, lime greens, and Poppins.
+
+## 官网
+
+- 官网：https://github.com/crqch/astryx-svelte#readme
+- 源码仓库：git+https://github.com/crqch/astryx-svelte.git
+- npm 页面：https://www.npmjs.com/package/@astryx-sv/theme-y2k
+
+## 历史版本号
+
+- 当前版本：0.7.17
+
+- 0.0.0-stage
+- 0.7.13
+- 0.7.14
+- 0.7.16
+- 0.7.17
+
+## 获取地址
+
+- npm 安装：`npm install @astryx-sv/theme-y2k`
+- npm registry：https://registry.npmjs.org/@astryx-sv/theme-y2k

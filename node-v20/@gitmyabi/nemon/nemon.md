@@ -1,0 +1,25 @@
+# @gitmyabi/nemon
+
+> 标签: abi, ethereum, ethers-v6, smart-contracts, typescript, viem, wagmi
+
+## 简介
+
+Auto-generated TypeScript type bindings for NEMon (build etherscan-nemon-0c802acb-1793203940512, commit b9cfd3f, branch etherscan)
+
+## 官网
+
+- 官网：https://github.com/etherscan/nemon#readme
+- 源码仓库：git+https://github.com/etherscan/nemon.git
+- npm 页面：https://www.npmjs.com/package/@gitmyabi/nemon
+
+## 历史版本号
+
+- 当前版本：1.0.0
+
+- 0.0.0-stage
+- 1.0.0
+
+## 获取地址
+
+- npm 安装：`npm install @gitmyabi/nemon`
+- npm registry：https://registry.npmjs.org/@gitmyabi/nemon

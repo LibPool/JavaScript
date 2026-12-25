@@ -1,0 +1,25 @@
+# @goatmr/core
+
+> 标签: JavaScript
+
+## 简介
+
+Portable orchestration core for GOAT Model Router
+
+## 官网
+
+- 官网：https://github.com/Ucup-Pristel/GOAT-Model-Router#readme
+- 源码仓库：git+https://github.com/Ucup-Pristel/GOAT-Model-Router.git
+- npm 页面：https://www.npmjs.com/package/@goatmr/core
+
+## 历史版本号
+
+- 当前版本：0.1.0-beta.1
+
+- 0.0.0-stage
+- 0.1.0-beta.1
+
+## 获取地址
+
+- npm 安装：`npm install @goatmr/core`
+- npm registry：https://registry.npmjs.org/@goatmr/core

@@ -1,0 +1,27 @@
+# @ohos-ports/regexp-function-name
+
+> 标签: capture, expression, function, match, name, re, regex, regexp, regular, stdlib
+
+## 简介
+
+Return a regular expression to capture a function name.
+
+## 官网
+
+- 官网：https://stdlib.io
+- 源码仓库：git://github.com/stdlib-js/regexp-function-name.git
+- npm 页面：https://www.npmjs.com/package/@ohos-ports/regexp-function-name
+
+## 历史版本号
+
+- 当前版本：0.2.3-beta.2
+
+- 0.0.0-stage
+- 0.2.3-beta.1
+- 0.2.3-beta.2
+
+## 获取地址
+
+- npm 安装：`npm install @ohos-ports/regexp-function-name`
+- npm registry：https://registry.npmjs.org/@ohos-ports/regexp-function-name
+- Node 要求：>=0.10.0

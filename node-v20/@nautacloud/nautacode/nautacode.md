@@ -1,0 +1,25 @@
+# @nautacloud/nautacode
+
+> 标签: JavaScript
+
+## 简介
+
+NautaCode: a free, MIT-licensed AI coding agent built to keep going on slow and unreliable connections.
+
+## 官网
+
+- 官网：https://github.com/NautaCloud/nautacode#readme
+- 源码仓库：git+https://github.com/NautaCloud/nautacode.git
+- npm 页面：https://www.npmjs.com/package/@nautacloud/nautacode
+
+## 历史版本号
+
+- 当前版本：0.1.0-rc.1
+
+- 0.0.0-stage
+- 0.1.0-rc.1
+
+## 获取地址
+
+- npm 安装：`npm install @nautacloud/nautacode`
+- npm registry：https://registry.npmjs.org/@nautacloud/nautacode
