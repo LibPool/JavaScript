@@ -1,0 +1,26 @@
+# dsh-autoloop
+
+> 标签: JavaScript
+
+## 简介
+
+Placeholder package (name reserved). DSH autoloop utilities.
+
+## 官网
+
+- 官网：https://www.npmjs.com/package/dsh-autoloop
+- 源码仓库：git+https://github.com/iasiv5
+- npm 页面：https://www.npmjs.com/package/dsh-autoloop
+
+## 历史版本号
+
+- 当前版本：0.0.1
+
+- 0.0.0-stage
+- 0.0.1
+
+## 获取地址
+
+- npm 安装：`npm install dsh-autoloop`
+- npm registry：https://registry.npmjs.org/dsh-autoloop
+- Node 要求：>=18

@@ -1,0 +1,27 @@
+# n8n-nodes-farol
+
+> 标签: farol, n8n-community-node-package, recipes, restaurant, technical-sheets
+
+## 简介
+
+n8n node for Farol: send a restaurant's recipes (technical sheets) and check the last submission.
+
+## 官网
+
+- 官网：https://github.com/rodrigotjf1-boop/n8n-nodes-farol#readme
+- 源码仓库：git+https://github.com/rodrigotjf1-boop/n8n-nodes-farol.git
+- npm 页面：https://www.npmjs.com/package/n8n-nodes-farol
+
+## 历史版本号
+
+- 当前版本：0.1.2
+
+- 0.0.0-stage
+- 0.1.0
+- 0.1.1
+- 0.1.2
+
+## 获取地址
+
+- npm 安装：`npm install n8n-nodes-farol`
+- npm registry：https://registry.npmjs.org/n8n-nodes-farol

@@ -1,0 +1,35 @@
+# @rangex/core
+
+> 标签: contenteditable, core, editor, engine, rangex, rich-text-editor, wysiwyg
+
+## 简介
+
+The RangeX rich text editor engine: document model, selection, formatting and the low-level editorAPI.
+
+## 官网
+
+- 官网：https://rangex.dev
+- 源码仓库：git+ssh://git@github.com/rangexjs/core.git
+- npm 页面：https://www.npmjs.com/package/@rangex/core
+
+## 历史版本号
+
+- 当前版本：1.0.0-beta.10
+
+- 0.0.0-stage
+- 1.0.0-beta.0
+- 1.0.0-beta.1
+- 1.0.0-beta.10
+- 1.0.0-beta.2
+- 1.0.0-beta.3
+- 1.0.0-beta.4
+- 1.0.0-beta.5
+- 1.0.0-beta.6
+- 1.0.0-beta.7
+- 1.0.0-beta.8
+- 1.0.0-beta.9
+
+## 获取地址
+
+- npm 安装：`npm install @rangex/core`
+- npm registry：https://registry.npmjs.org/@rangex/core

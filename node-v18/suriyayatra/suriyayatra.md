@@ -1,0 +1,34 @@
+# suriyayatra
+
+> 标签: ai-tools, astrology, calendar, cli, ephemeris, horakhun, json-schema, lunar, suriyayatra, thai, จันทรคติ, ลัคนา, วันพระ, สมผุสดาว, สุริยยาตร์, โหราศาสตร์
+
+## 简介
+
+Thai suriyayatra (สุริยยาตร์) calculations: the Thai lunar calendar, holy days, planet positions (Sun to Uranus, Rahu, Ketu), sign changes, retrograde periods and the ascendant (lagna). Zero dependencies.
+
+## 官网
+
+- 官网：https://github.com/Lucifer-911GT/suriyayatra#readme
+- 源码仓库：git+https://github.com/Lucifer-911GT/suriyayatra.git
+- npm 页面：https://www.npmjs.com/package/suriyayatra
+
+## 历史版本号
+
+- 当前版本：0.2.5
+
+- 0.1.0
+- 0.1.1
+- 0.1.2
+- 0.1.3
+- 0.2.0
+- 0.2.1
+- 0.2.2
+- 0.2.3
+- 0.2.4
+- 0.2.5
+
+## 获取地址
+
+- npm 安装：`npm install suriyayatra`
+- npm registry：https://registry.npmjs.org/suriyayatra
+- Node 要求：>=18

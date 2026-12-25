@@ -1,0 +1,29 @@
+# agent-gatekeeper
+
+> 标签: agents, ai, claude-code, firewall, mcp, security
+
+## 简介
+
+A firewall for AI agents: see, block and audit what Claude Code, Codex & MCP tools do on your machine.
+
+## 官网
+
+- 官网：https://agent-gatekeeper-taupe.vercel.app
+- npm 页面：https://www.npmjs.com/package/agent-gatekeeper
+
+## 历史版本号
+
+- 当前版本：0.1.4
+
+- 0.0.0-stage
+- 0.1.0
+- 0.1.1
+- 0.1.2
+- 0.1.3
+- 0.1.4
+
+## 获取地址
+
+- npm 安装：`npm install agent-gatekeeper`
+- npm registry：https://registry.npmjs.org/agent-gatekeeper
+- Node 要求：>=22.5

@@ -1,0 +1,26 @@
+# @tarvajs/async
+
+> 标签: JavaScript
+
+## 简介
+
+Tarva cache, events, queues, scheduler, storage, mail, notifications and durable workflows
+
+## 官网
+
+- 官网：https://tarva.logres.io
+- 源码仓库：git+https://github.com/logres-io/tarva.git
+- npm 页面：https://www.npmjs.com/package/@tarvajs/async
+
+## 历史版本号
+
+- 当前版本：0.8.1
+
+- 0.0.0-stage
+- 0.8.1
+
+## 获取地址
+
+- npm 安装：`npm install @tarvajs/async`
+- npm registry：https://registry.npmjs.org/@tarvajs/async
+- Node 要求：>=22.18
