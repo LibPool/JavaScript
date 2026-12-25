@@ -1,0 +1,26 @@
+# @tallystone/preact-email-markdown
+
+> 标签: JavaScript
+
+## 简介
+
+markdown component for Preact email
+
+## 官网
+
+- 官网：https://github.com/Tallystone/preact-email#readme
+- 源码仓库：git+https://github.com/Tallystone/preact-email.git
+- npm 页面：https://www.npmjs.com/package/@tallystone/preact-email-markdown
+
+## 历史版本号
+
+- 当前版本：0.1.1
+
+- 0.0.0-stage
+- 0.1.0
+- 0.1.1
+
+## 获取地址
+
+- npm 安装：`npm install @tallystone/preact-email-markdown`
+- npm registry：https://registry.npmjs.org/@tallystone/preact-email-markdown

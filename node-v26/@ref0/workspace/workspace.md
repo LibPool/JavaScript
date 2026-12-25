@@ -1,0 +1,36 @@
+# @ref0/workspace
+
+> 标签: JavaScript
+
+## 简介
+
+The lint and workspace checks every ref-0 repo shares
+
+## 官网
+
+- 官网：https://github.com/ref-0/home#readme
+- 源码仓库：git+https://github.com/ref-0/home.git
+- npm 页面：https://www.npmjs.com/package/@ref0/workspace
+
+## 历史版本号
+
+- 当前版本：0.27.0
+
+- 0.23.0
+- 0.24.0
+- 0.25.0
+- 0.26.0
+- 0.27.0
+- 0.3.0
+- 0.4.0
+- 0.5.0
+- 0.6.0
+- 0.7.0
+- 0.8.0
+- 0.9.0
+
+## 获取地址
+
+- npm 安装：`npm install @ref0/workspace`
+- npm registry：https://registry.npmjs.org/@ref0/workspace
+- Node 要求：>=24

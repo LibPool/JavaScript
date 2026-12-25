@@ -1,0 +1,35 @@
+# @sathamai/sdk
+
+> 标签: indian-languages, realtime, satham, speech, speech-to-speech, voice-agent, websocket
+
+## 简介
+
+Node.js client for satham's realtime speech-to-speech API
+
+## 官网
+
+- 官网：https://satham.ai
+- 源码仓库：git+https://github.com/sathamai/satham.git
+- npm 页面：https://www.npmjs.com/package/@sathamai/sdk
+
+## 历史版本号
+
+- 当前版本：0.1.10
+
+- 0.0.0-stage
+- 0.1.1
+- 0.1.10
+- 0.1.2
+- 0.1.3
+- 0.1.4
+- 0.1.5
+- 0.1.6
+- 0.1.7
+- 0.1.8
+- 0.1.9
+
+## 获取地址
+
+- npm 安装：`npm install @sathamai/sdk`
+- npm registry：https://registry.npmjs.org/@sathamai/sdk
+- Node 要求：>=20

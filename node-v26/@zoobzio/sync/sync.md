@@ -1,0 +1,32 @@
+# @zoobzio/sync
+
+> 标签: JavaScript
+
+## 简介
+
+Headless sync service: a polling interval a visitor sets, the time of the last sync, and the loop that polls for what changed since. No framework dependency.
+
+## 官网
+
+- 官网：https://github.com/zoobzio/foundation#readme
+- 源码仓库：git+https://github.com/zoobzio/foundation.git
+- npm 页面：https://www.npmjs.com/package/@zoobzio/sync
+
+## 历史版本号
+
+- 当前版本：0.1.19
+
+- 0.0.0-stage
+- 0.1.11
+- 0.1.13
+- 0.1.14
+- 0.1.15
+- 0.1.16
+- 0.1.17
+- 0.1.18
+- 0.1.19
+
+## 获取地址
+
+- npm 安装：`npm install @zoobzio/sync`
+- npm registry：https://registry.npmjs.org/@zoobzio/sync

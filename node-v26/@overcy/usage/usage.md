@@ -1,0 +1,29 @@
+# @overcy/usage
+
+> 标签: JavaScript
+
+## 简介
+
+Native usage CLI for telemetry configuration and TER scores
+
+## 官网
+
+- 官网：https://github.com/OvercyAI/develop-usage
+- 源码仓库：git+https://github.com/OvercyAI/develop-usage.git
+- npm 页面：https://www.npmjs.com/package/@overcy/usage
+
+## 历史版本号
+
+- 当前版本：0.1.3
+
+- 0.0.0-stage
+- 0.1.0
+- 0.1.1
+- 0.1.2
+- 0.1.3
+
+## 获取地址
+
+- npm 安装：`npm install @overcy/usage`
+- npm registry：https://registry.npmjs.org/@overcy/usage
+- Node 要求：>=20

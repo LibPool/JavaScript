@@ -1,0 +1,30 @@
+# @vibrolaser/birds-ui
+
+> 标签: JavaScript
+
+## 简介
+
+Дизайн-система BIRDS / VL: токены, стили, компоненты, иконки, логотипы и каркас для Next.js-приложений Vibro-Laser
+
+## 官网
+
+- 官网：https://github.com/vibrolaser/birds-ui#readme
+- 源码仓库：git+https://github.com/vibrolaser/birds-ui.git
+- npm 页面：https://www.npmjs.com/package/@vibrolaser/birds-ui
+
+## 历史版本号
+
+- 当前版本：0.10.0
+
+- 0.0.0-stage
+- 0.10.0
+- 0.7.1
+- 0.7.2
+- 0.7.3
+- 0.8.0
+- 0.9.0
+
+## 获取地址
+
+- npm 安装：`npm install @vibrolaser/birds-ui`
+- npm registry：https://registry.npmjs.org/@vibrolaser/birds-ui

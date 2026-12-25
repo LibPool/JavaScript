@@ -1,0 +1,26 @@
+# @mrfentmen/cave-pack-guide-mcp
+
+> 标签: audit, cave, cave-pack, guide, mcp, model-context-protocol, pack
+
+## 简介
+
+Real local JSON analysis of cave pack guide in the Cave Pack lane. 25 MCP tools, no paywall.
+
+## 官网
+
+- 官网：https://github.com/mrfentmen/awesome-servers#readme
+- 源码仓库：git+https://github.com/mrfentmen/awesome-servers.git
+- npm 页面：https://www.npmjs.com/package/@mrfentmen/cave-pack-guide-mcp
+
+## 历史版本号
+
+- 当前版本：1.0.0
+
+- 0.0.0-stage
+- 1.0.0
+
+## 获取地址
+
+- npm 安装：`npm install @mrfentmen/cave-pack-guide-mcp`
+- npm registry：https://registry.npmjs.org/@mrfentmen/cave-pack-guide-mcp
+- Node 要求：>=18

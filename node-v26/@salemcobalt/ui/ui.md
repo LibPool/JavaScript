@@ -1,0 +1,36 @@
+# @salemcobalt/ui
+
+> 标签: JavaScript
+
+## 简介
+
+React components for the Salem Cobalt design system: Button, Badge, Card, Stack, Inline, Kbd, Dialog.
+
+## 官网
+
+- 官网：https://github.com/sghoweri/design-system#readme
+- 源码仓库：git+https://github.com/sghoweri/design-system.git
+- npm 页面：https://www.npmjs.com/package/@salemcobalt/ui
+
+## 历史版本号
+
+- 当前版本：0.1.1
+
+- 0.2.0-rc.48
+- 0.2.0-rc.49
+- 0.2.0-rc.5
+- 0.2.0-rc.50
+- 0.2.0-rc.51
+- 0.2.0-rc.52
+- 0.2.0-rc.53
+- 0.2.0-rc.54
+- 0.2.0-rc.6
+- 0.2.0-rc.7
+- 0.2.0-rc.8
+- 0.2.0-rc.9
+- 共 57 个版本，完整清单见 npm registry。
+
+## 获取地址
+
+- npm 安装：`npm install @salemcobalt/ui`
+- npm registry：https://registry.npmjs.org/@salemcobalt/ui

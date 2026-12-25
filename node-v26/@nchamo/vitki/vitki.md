@@ -1,0 +1,37 @@
+# @nchamo/vitki
+
+> 标签: JavaScript
+
+## 简介
+
+Vitki: a local web workbench for parallel Claude tasks, each in its own container. Private beta.
+
+## 官网
+
+- 官网：https://github.com/nchamo/vitki#readme
+- 源码仓库：git+https://github.com/nchamo/vitki.git
+- npm 页面：https://www.npmjs.com/package/@nchamo/vitki
+
+## 历史版本号
+
+- 当前版本：0.1.0-next.0.g314999b
+
+- 0.1.0-next.661.g64fd32e
+- 0.1.0-next.668.g0fe1ecb
+- 0.1.0-next.675.gd14f17b
+- 0.1.0-next.680.gc0a4021
+- 0.1.0-next.682.gff93c8e
+- 0.1.0-next.688.ga9eea73
+- 0.1.0-next.690.gdf0f7e5
+- 0.1.0-next.696.g70bcb15
+- 0.1.0-next.697.ge3b8943
+- 0.1.0-next.700.g2cbcb36
+- 0.1.0-next.704.g5f0d57e
+- 0.1.0-next.705.gf83fc13
+- 共 196 个版本，完整清单见 npm registry。
+
+## 获取地址
+
+- npm 安装：`npm install @nchamo/vitki`
+- npm registry：https://registry.npmjs.org/@nchamo/vitki
+- Node 要求：>=22

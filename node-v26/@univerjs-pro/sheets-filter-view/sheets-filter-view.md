@@ -1,0 +1,26 @@
+# @univerjs-pro/sheets-filter-view
+
+> 标签: JavaScript
+
+## 简介
+
+Named and session-local filter views for Univer Sheets.
+
+## 官网
+
+- npm 页面：https://www.npmjs.com/package/@univerjs-pro/sheets-filter-view
+
+## 历史版本号
+
+- 当前版本：1.7.0
+
+- 0.0.0-stage
+- 1.7.0
+- 1.7.0-alpha.0
+- 1.7.0-alpha.1
+- 1.7.0-alpha.2
+
+## 获取地址
+
+- npm 安装：`npm install @univerjs-pro/sheets-filter-view`
+- npm registry：https://registry.npmjs.org/@univerjs-pro/sheets-filter-view

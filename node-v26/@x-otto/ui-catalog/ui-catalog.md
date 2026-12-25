@@ -1,0 +1,33 @@
+# @x-otto/ui-catalog
+
+> 标签: JavaScript
+
+## 简介
+
+UI 贡献目录：位置 / 区域 / 条目 / 中间件 / 主题 / 渲染器的校验、选举、定序与只读投影
+
+## 官网
+
+- npm 页面：https://www.npmjs.com/package/@x-otto/ui-catalog
+
+## 历史版本号
+
+- 当前版本：0.3.0-beta.0
+
+- 0.5.0-beta.17
+- 0.5.0-beta.18
+- 0.5.0-beta.19
+- 0.5.0-beta.2
+- 0.5.0-beta.20
+- 0.5.0-beta.3
+- 0.5.0-beta.4
+- 0.5.0-beta.5
+- 0.5.0-beta.6
+- 0.5.0-beta.7
+- 0.5.0-beta.8
+- 0.5.0-beta.9
+
+## 获取地址
+
+- npm 安装：`npm install @x-otto/ui-catalog`
+- npm registry：https://registry.npmjs.org/@x-otto/ui-catalog
