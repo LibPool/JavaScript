@@ -1,0 +1,25 @@
+# typo3-backend-playground
+
+> 标签: JavaScript
+
+## 简介
+
+typo3-backend-playground - JavaScript library from npm
+
+## 官网
+
+- 官网：https://github.com/maikschneider/typo3-backend-playground#readme
+- 源码仓库：git+https://github.com/maikschneider/typo3-backend-playground.git
+- npm 页面：https://www.npmjs.com/package/typo3-backend-playground
+
+## 历史版本号
+
+- 当前版本：0.0.0
+
+- 0.0.0
+- 0.0.0-stage
+
+## 获取地址
+
+- npm 安装：`npm install typo3-backend-playground`
+- npm registry：https://registry.npmjs.org/typo3-backend-playground

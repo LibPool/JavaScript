@@ -1,0 +1,29 @@
+# jsonresume-theme-rounded-profile
+
+> 标签: blue, jsonresume, jsonresume-theme, playful, right
+
+## 简介
+
+Rounded sans typography and soft blue section tabs create an approachable page. Use a quiet right rail and avoid enclosing every entry in a separate card.
+
+## 官网
+
+- 官网：https://github.com/jsonresume/jsonresume.org#readme
+- 源码仓库：git+https://github.com/jsonresume/jsonresume.org.git
+- npm 页面：https://www.npmjs.com/package/jsonresume-theme-rounded-profile
+
+## 历史版本号
+
+- 当前版本：0.2.3
+
+- 0.0.0-stage
+- 0.2.0
+- 0.2.1
+- 0.2.2
+- 0.2.3
+
+## 获取地址
+
+- npm 安装：`npm install jsonresume-theme-rounded-profile`
+- npm registry：https://registry.npmjs.org/jsonresume-theme-rounded-profile
+- Node 要求：>=18

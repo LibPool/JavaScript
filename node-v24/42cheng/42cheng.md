@@ -1,0 +1,24 @@
+# 42cheng
+
+> 标签: 42.space, 42cheng, agent, bnb-chain, bsc, cli, prediction-market, skill
+
+## 简介
+
+Unofficial command-line trader for 42.space prediction markets on BNB Chain: Privy login with a PIN-encrypted local key, manual trades, volume farming, take-profit and Blitz. No third-party API key.
+
+## 官网
+
+- npm 页面：https://www.npmjs.com/package/42cheng
+
+## 历史版本号
+
+- 当前版本：1.0.2
+
+- 0.0.0-stage
+- 1.0.2
+
+## 获取地址
+
+- npm 安装：`npm install 42cheng`
+- npm registry：https://registry.npmjs.org/42cheng
+- Node 要求：>=18

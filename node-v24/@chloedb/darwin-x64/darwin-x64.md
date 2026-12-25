@@ -1,0 +1,33 @@
+# @chloedb/darwin-x64
+
+> 标签: JavaScript
+
+## 简介
+
+ChloeDB's native addon for darwin-x64, which the package chloedb loads
+
+## 官网
+
+- 官网：https://chloetech-ai.github.io/chloedb/site/docs/javascript.html
+- 源码仓库：git+https://github.com/chloetech-ai/chloedb.git
+- npm 页面：https://www.npmjs.com/package/@chloedb/darwin-x64
+
+## 历史版本号
+
+- 当前版本：0.3.13
+
+- 0.0.0-stage
+- 0.3.10
+- 0.3.11
+- 0.3.12
+- 0.3.13
+- 0.3.5
+- 0.3.6
+- 0.3.7
+- 0.3.8
+- 0.3.9
+
+## 获取地址
+
+- npm 安装：`npm install @chloedb/darwin-x64`
+- npm registry：https://registry.npmjs.org/@chloedb/darwin-x64

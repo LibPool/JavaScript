@@ -1,0 +1,26 @@
+# @aiking/bridge-jtg5110
+
+> 标签: JTG 5110—2023, 公路养护技术标准, 养护, 桥梁, 规范
+
+## 简介
+
+JTG 5110—2023《公路养护技术标准》：量化条款与表格结构化查询工具
+
+## 官网
+
+- npm 页面：https://www.npmjs.com/package/@aiking/bridge-jtg5110
+
+## 历史版本号
+
+- 当前版本：0.1.3
+
+- 0.0.0-stage
+- 0.1.0
+- 0.1.1
+- 0.1.2
+- 0.1.3
+
+## 获取地址
+
+- npm 安装：`npm install @aiking/bridge-jtg5110`
+- npm registry：https://registry.npmjs.org/@aiking/bridge-jtg5110

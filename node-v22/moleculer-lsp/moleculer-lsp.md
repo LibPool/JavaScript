@@ -1,0 +1,30 @@
+# moleculer-lsp
+
+> 标签: javascript, language-server, lsp, microservices, moleculer, moleculerjs
+
+## 简介
+
+Language server for Moleculer.js: go to definition, find references, document symbols and diagnostics across services, mixins and events
+
+## 官网
+
+- 官网：https://github.com/Anshuman115/moleculer-lsp#readme
+- 源码仓库：git+https://github.com/Anshuman115/moleculer-lsp.git
+- npm 页面：https://www.npmjs.com/package/moleculer-lsp
+
+## 历史版本号
+
+- 当前版本：0.4.1
+
+- 0.0.0-stage
+- 0.1.0
+- 0.1.1
+- 0.3.0
+- 0.4.0
+- 0.4.1
+
+## 获取地址
+
+- npm 安装：`npm install moleculer-lsp`
+- npm registry：https://registry.npmjs.org/moleculer-lsp
+- Node 要求：>=18

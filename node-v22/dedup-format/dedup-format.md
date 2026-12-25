@@ -1,0 +1,29 @@
+# dedup-format
+
+> 标签: binary-format, cbor, columnar, compression, data-transfer, deduplication, huffman, json-alternative, messagepack, napi, native, serialization
+
+## 简介
+
+deDUP: a compact binary format for transferring structured data (native addon for Node)
+
+## 官网
+
+- 官网：https://github.com/adapt-to-it/dedup#readme
+- 源码仓库：git+https://github.com/adapt-to-it/dedup.git
+- npm 页面：https://www.npmjs.com/package/dedup-format
+
+## 历史版本号
+
+- 当前版本：0.4.0
+
+- 0.0.0-stage
+- 0.1.0
+- 0.2.0
+- 0.3.0
+- 0.4.0
+
+## 获取地址
+
+- npm 安装：`npm install dedup-format`
+- npm registry：https://registry.npmjs.org/dedup-format
+- Node 要求：>=18

@@ -1,0 +1,33 @@
+# @dastavez/ai
+
+> 标签: JavaScript
+
+## 简介
+
+Dastavez AI assistant: any provider or your own model, a server gateway that keeps keys, and changes to accept or reject.
+
+## 官网
+
+- 官网：https://github.com/PrajwalIsharanChaudharyTharu/dastavez#readme
+- 源码仓库：git+https://github.com/PrajwalIsharanChaudharyTharu/dastavez.git
+- npm 页面：https://www.npmjs.com/package/@dastavez/ai
+
+## 历史版本号
+
+- 当前版本：1.5.0
+
+- 0.0.0-stage
+- 1.1.0
+- 1.1.1
+- 1.2.0
+- 1.2.1
+- 1.2.2
+- 1.3.0
+- 1.4.0
+- 1.5.0
+
+## 获取地址
+
+- npm 安装：`npm install @dastavez/ai`
+- npm registry：https://registry.npmjs.org/@dastavez/ai
+- Node 要求：>=20

@@ -1,0 +1,25 @@
+# slashsci-mcp
+
+> 标签: annotations, mcp, papers, slashsci
+
+## 简介
+
+Connect AI tools (WorkBuddy, Codex, Claude …) to the SlashSci apps on this computer over MCP stdio. Relays to each app's local MCP; nothing leaves the computer.
+
+## 官网
+
+- 官网：https://slashsci.com
+- npm 页面：https://www.npmjs.com/package/slashsci-mcp
+
+## 历史版本号
+
+- 当前版本：1.0.0
+
+- 0.0.0-stage
+- 1.0.0
+
+## 获取地址
+
+- npm 安装：`npm install slashsci-mcp`
+- npm registry：https://registry.npmjs.org/slashsci-mcp
+- Node 要求：>=18

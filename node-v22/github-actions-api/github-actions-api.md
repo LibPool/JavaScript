@@ -1,0 +1,25 @@
+# github-actions-api
+
+> 标签: actions, github, typescript
+
+## 简介
+
+Node.js wrapper exposing GitHub Actions toolkit APIs through package subpaths
+
+## 官网
+
+- 源码仓库：git+https://github.com/alexeyandkartashov/ucode.ts.git
+- npm 页面：https://www.npmjs.com/package/github-actions-api
+
+## 历史版本号
+
+- 当前版本：1.0.0
+
+- 0.0.0-stage
+- 1.0.0
+
+## 获取地址
+
+- npm 安装：`npm install github-actions-api`
+- npm registry：https://registry.npmjs.org/github-actions-api
+- Node 要求：>=24.16.0

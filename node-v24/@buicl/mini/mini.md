@@ -1,0 +1,36 @@
+# @buicl/mini
+
+> 标签: JavaScript
+
+## 简介
+
+Minimal, zero-dependency core of buicl: declare, parse, route and run a type-safe CLI
+
+## 官网
+
+- 官网：https://github.com/nazozokc/buicl
+- 源码仓库：git+https://github.com/nazozokc/buicl.git
+- npm 页面：https://www.npmjs.com/package/@buicl/mini
+
+## 历史版本号
+
+- 当前版本：0.13.0
+
+- 0.10.0
+- 0.11.1
+- 0.12.0
+- 0.13.0
+- 0.5.4
+- 0.6.0
+- 0.7.0
+- 0.7.2
+- 0.7.3
+- 0.8.0
+- 0.9.0
+- 0.9.1
+
+## 获取地址
+
+- npm 安装：`npm install @buicl/mini`
+- npm registry：https://registry.npmjs.org/@buicl/mini
+- Node 要求：>=22

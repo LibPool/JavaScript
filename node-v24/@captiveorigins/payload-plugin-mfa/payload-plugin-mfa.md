@@ -1,0 +1,26 @@
+# @captiveorigins/payload-plugin-mfa
+
+> 标签: 2fa, authentication, mfa, payload, payload-plugin, payloadcms, recovery-codes, security, totp, two-factor, two-step
+
+## 简介
+
+MFA for Payload (two-step sign-in): an authenticator code after the password, with email and recovery codes as backups, each used once, rate limited per account, and required by a rule you set.
+
+## 官网
+
+- 官网：https://github.com/CaptiveOrigins/payload-plugin-mfa#readme
+- 源码仓库：git+https://github.com/CaptiveOrigins/payload-plugin-mfa.git
+- npm 页面：https://www.npmjs.com/package/@captiveorigins/payload-plugin-mfa
+
+## 历史版本号
+
+- 当前版本：0.1.0
+
+- 0.0.0-stage
+- 0.1.0
+
+## 获取地址
+
+- npm 安装：`npm install @captiveorigins/payload-plugin-mfa`
+- npm registry：https://registry.npmjs.org/@captiveorigins/payload-plugin-mfa
+- Node 要求：>=22

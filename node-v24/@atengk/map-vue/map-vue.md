@@ -1,0 +1,27 @@
+# @atengk/map-vue
+
+> 标签: JavaScript
+
+## 简介
+
+面向现代 Web 应用与企业级系统的工业级多源地图、坐标拾取、空间电子围栏与轨迹回放扩展基础设施
+
+## 官网
+
+- 官网：https://github.com/atengk/ateng-ui#readme
+- 源码仓库：git+https://github.com/atengk/ateng-ui.git
+- npm 页面：https://www.npmjs.com/package/@atengk/map-vue
+
+## 历史版本号
+
+- 当前版本：1.2.0
+
+- 0.0.0-stage
+- 1.1.0
+- 1.1.1
+- 1.2.0
+
+## 获取地址
+
+- npm 安装：`npm install @atengk/map-vue`
+- npm registry：https://registry.npmjs.org/@atengk/map-vue

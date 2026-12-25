@@ -1,0 +1,36 @@
+# dsh-workbench-message
+
+> 标签: deepseek-harness, dsh, dsh-plugin, inbox, message, notification, sound
+
+## 简介
+
+个人工作台消息插件：统一消息发送入口、收件箱、未读统计与提示音
+
+## 官网
+
+- 官网：https://github.com/ityyq777/dsh-workbench#readme
+- 源码仓库：git+https://github.com/ityyq777/dsh-workbench.git
+- npm 页面：https://www.npmjs.com/package/dsh-workbench-message
+
+## 历史版本号
+
+- 当前版本：0.8.9
+
+- 0.6.4
+- 0.6.5
+- 0.6.8
+- 0.7.0
+- 0.7.1
+- 0.8.0
+- 0.8.3
+- 0.8.4
+- 0.8.5
+- 0.8.6
+- 0.8.7
+- 0.8.9
+
+## 获取地址
+
+- npm 安装：`npm install dsh-workbench-message`
+- npm registry：https://registry.npmjs.org/dsh-workbench-message
+- Node 要求：>=22.5

@@ -1,0 +1,28 @@
+# @corewire/core
+
+> 标签: JavaScript
+
+## 简介
+
+Shared core for the CoreWire protocol packages: encoding, crypto, transport, pairing and discovery.
+
+## 官网
+
+- 官网：https://corewire.dev
+- 源码仓库：git+https://github.com/basmilius/apple-protocols.git
+- npm 页面：https://www.npmjs.com/package/@corewire/core
+
+## 历史版本号
+
+- 当前版本：0.0.0
+
+- 0.0.0
+- 0.0.0-stage
+- 1.0.0-beta.1
+- 1.0.0-next.1
+- 1.0.0-next.2
+
+## 获取地址
+
+- npm 安装：`npm install @corewire/core`
+- npm registry：https://registry.npmjs.org/@corewire/core

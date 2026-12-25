@@ -1,0 +1,26 @@
+# test-phase
+
+> 标签: bdd, eslint, eslint-plugin, eslintplugin, gherkin, given, test-phase, testing, then, when
+
+## 简介
+
+Track whether your test code is running in the given, when or then phase.
+
+## 官网
+
+- 官网：https://github.com/BloomTechNL/test-phase#readme
+- 源码仓库：git+https://github.com/BloomTechNL/test-phase.git
+- npm 页面：https://www.npmjs.com/package/test-phase
+
+## 历史版本号
+
+- 当前版本：0.1.0
+
+- 0.0.0-stage
+- 0.1.0
+
+## 获取地址
+
+- npm 安装：`npm install test-phase`
+- npm registry：https://registry.npmjs.org/test-phase
+- Node 要求：>=18

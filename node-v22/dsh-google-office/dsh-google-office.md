@@ -1,0 +1,34 @@
+# dsh-google-office
+
+> 标签: JavaScript
+
+## 简介
+
+Google Workspace sidebar, reviewable Gmail and Chat drafts, and Slides design for DeepSeek Harness
+
+## 官网
+
+- npm 页面：https://www.npmjs.com/package/dsh-google-office
+
+## 历史版本号
+
+- 当前版本：0.10.0
+
+- 0.5.7
+- 0.5.8
+- 0.5.9
+- 0.6.0
+- 0.7.0
+- 0.7.1
+- 0.8.0
+- 0.8.1
+- 0.9.0
+- 0.9.1
+- 0.9.2
+- 0.9.3
+
+## 获取地址
+
+- npm 安装：`npm install dsh-google-office`
+- npm registry：https://registry.npmjs.org/dsh-google-office
+- Node 要求：>=22
