@@ -1,0 +1,26 @@
+# @mrfentmen/physical-therapy-tracker-mcp
+
+> 标签: audit, health-wellness, mcp, model-context-protocol, physical-therapy, tracker
+
+## 简介
+
+Real local JSON analysis of physical-therapy tracker in the Health & Wellness lane. 25 MCP tools, no paywall.
+
+## 官网
+
+- 官网：https://github.com/mrfentmen/awesome-servers#readme
+- 源码仓库：git+https://github.com/mrfentmen/awesome-servers.git
+- npm 页面：https://www.npmjs.com/package/@mrfentmen/physical-therapy-tracker-mcp
+
+## 历史版本号
+
+- 当前版本：1.0.0
+
+- 0.0.0-stage
+- 1.0.0
+
+## 获取地址
+
+- npm 安装：`npm install @mrfentmen/physical-therapy-tracker-mcp`
+- npm registry：https://registry.npmjs.org/@mrfentmen/physical-therapy-tracker-mcp
+- Node 要求：>=18

@@ -1,0 +1,35 @@
+# @doyzheng/ezllm-workbuddy-pool-auth
+
+> 标签: codebuddy, ezllm, opencode, plugin, workbuddy
+
+## 简介
+
+WorkBuddy 多账号池插件：账号管理、每账号每日随机时刻签到、可用性自动探测、积分查询、登录态续期与按 session 轮转的 OpenAI 兼容转发；自带设置 UI
+
+## 官网
+
+- 源码仓库：https://gitee.com/doyzheng/ezllm
+- npm 页面：https://www.npmjs.com/package/@doyzheng/ezllm-workbuddy-pool-auth
+
+## 历史版本号
+
+- 当前版本：0.1.16
+
+- 0.1.13
+- 0.1.14
+- 0.1.15
+- 0.1.16
+- 0.1.2
+- 0.1.3
+- 0.1.4
+- 0.1.5
+- 0.1.6
+- 0.1.7
+- 0.1.8
+- 0.1.9
+
+## 获取地址
+
+- npm 安装：`npm install @doyzheng/ezllm-workbuddy-pool-auth`
+- npm registry：https://registry.npmjs.org/@doyzheng/ezllm-workbuddy-pool-auth
+- Node 要求：>=18

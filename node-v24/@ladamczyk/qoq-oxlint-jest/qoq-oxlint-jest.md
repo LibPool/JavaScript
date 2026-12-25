@@ -1,0 +1,26 @@
+# @ladamczyk/qoq-oxlint-jest
+
+> 标签: JavaScript
+
+## 简介
+
+Oxlint Jest delta layer for QoQ (100% native jest rules)
+
+## 官网
+
+- 官网：https://github.com/ladamczyk-it/qoq/tree/master/packages/oxlint-jest
+- 源码仓库：git+https://github.com/ladamczyk-it/qoq.git
+- npm 页面：https://www.npmjs.com/package/@ladamczyk/qoq-oxlint-jest
+
+## 历史版本号
+
+- 当前版本：8.0.0
+
+- 0.0.0-stage
+- 8.0.0
+
+## 获取地址
+
+- npm 安装：`npm install @ladamczyk/qoq-oxlint-jest`
+- npm registry：https://registry.npmjs.org/@ladamczyk/qoq-oxlint-jest
+- Node 要求：^22.22.2 || ^24.15.0 || >=26.0.0

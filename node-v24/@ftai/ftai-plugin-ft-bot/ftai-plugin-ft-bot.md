@@ -1,0 +1,34 @@
+# @ftai/ftai-plugin-ft-bot
+
+> 标签: JavaScript
+
+## 简介
+
+Message Ft Bot and connect it to your computer from FtAi Desktop.
+
+## 官网
+
+- npm 页面：https://www.npmjs.com/package/@ftai/ftai-plugin-ft-bot
+
+## 历史版本号
+
+- 当前版本：0.9.6
+
+- 0.5.0
+- 0.6.0
+- 0.7.0
+- 0.8.0
+- 0.8.1
+- 0.9.0
+- 0.9.1
+- 0.9.2
+- 0.9.3
+- 0.9.4
+- 0.9.5
+- 0.9.6
+
+## 获取地址
+
+- npm 安装：`npm install @ftai/ftai-plugin-ft-bot`
+- npm registry：https://registry.npmjs.org/@ftai/ftai-plugin-ft-bot
+- Node 要求：>=22.12

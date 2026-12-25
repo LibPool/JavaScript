@@ -1,0 +1,27 @@
+# @khalidsaidi/tldr
+
+> 标签: JavaScript
+
+## 简介
+
+Install tldr for brief replies in Codex and Claude Code.
+
+## 官网
+
+- 官网：https://github.com/khalidsaidi/skills#readme
+- 源码仓库：git+https://github.com/khalidsaidi/skills.git
+- npm 页面：https://www.npmjs.com/package/@khalidsaidi/tldr
+
+## 历史版本号
+
+- 当前版本：0.1.1
+
+- 0.0.0-stage
+- 0.1.0
+- 0.1.1
+
+## 获取地址
+
+- npm 安装：`npm install @khalidsaidi/tldr`
+- npm registry：https://registry.npmjs.org/@khalidsaidi/tldr
+- Node 要求：>=18

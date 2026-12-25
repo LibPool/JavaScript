@@ -1,0 +1,36 @@
+# @nowind-ui/patterns
+
+> 标签: contracts, design-system, nowind, patterns
+
+## 简介
+
+Nowind's pattern, block and widget contracts: component trees built from @nowind-ui/components, with their schemas. Agents: start at llms.txt in the package root.
+
+## 官网
+
+- 官网：https://kimgranlund.github.io/nowind/
+- 源码仓库：git+https://github.com/kimgranlund/nowind.git
+- npm 页面：https://www.npmjs.com/package/@nowind-ui/patterns
+
+## 历史版本号
+
+- 当前版本：1.6.5
+
+- 1.0.0
+- 1.1.0
+- 1.2.0
+- 1.3.0
+- 1.4.0
+- 1.5.0
+- 1.6.0
+- 1.6.1
+- 1.6.2
+- 1.6.3
+- 1.6.4
+- 1.6.5
+
+## 获取地址
+
+- npm 安装：`npm install @nowind-ui/patterns`
+- npm registry：https://registry.npmjs.org/@nowind-ui/patterns
+- Node 要求：>=18

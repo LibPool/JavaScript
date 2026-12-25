@@ -1,0 +1,26 @@
+# @omics-os/pi-lobster
+
+> 标签: bioinformatics, lobster, lobster-ai, mcp, pi, pi-package
+
+## 简介
+
+Clean, one-line rows for Lobster AI's MCP tools in the pi coding agent.
+
+## 官网
+
+- 官网：https://github.com/the-omics-os/pi-lobster#readme
+- 源码仓库：git+https://github.com/the-omics-os/pi-lobster.git
+- npm 页面：https://www.npmjs.com/package/@omics-os/pi-lobster
+
+## 历史版本号
+
+- 当前版本：1.3.2
+
+- 0.0.0-stage
+- 1.3.2
+
+## 获取地址
+
+- npm 安装：`npm install @omics-os/pi-lobster`
+- npm registry：https://registry.npmjs.org/@omics-os/pi-lobster
+- Node 要求：>=22.18

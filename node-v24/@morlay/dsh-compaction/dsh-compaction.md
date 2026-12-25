@@ -1,0 +1,34 @@
+# @morlay/dsh-compaction
+
+> 标签: JavaScript
+
+## 简介
+
+上下文压缩：判定何时压、压成什么形状，并附 `/compact` 命令入口。
+
+## 官网
+
+- 源码仓库：https://github.com/morlay/zephyr.git
+- npm 页面：https://www.npmjs.com/package/@morlay/dsh-compaction
+
+## 历史版本号
+
+- 当前版本：0.2.4
+
+- 0.0.0-stage
+- 0.2.0
+- 0.2.0-alpha.0
+- 0.2.0-alpha.1
+- 0.2.0-alpha.2
+- 0.2.0-alpha.3
+- 0.2.0-alpha.4
+- 0.2.1
+- 0.2.2
+- 0.2.3
+- 0.2.4
+- 0.2.5-alpha.1
+
+## 获取地址
+
+- npm 安装：`npm install @morlay/dsh-compaction`
+- npm registry：https://registry.npmjs.org/@morlay/dsh-compaction

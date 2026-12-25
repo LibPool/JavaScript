@@ -1,0 +1,29 @@
+# @leotang92/dsh-claude-slides
+
+> 标签: deepseek-harness, dsh, dsh-plugin, presentation, skill, slides
+
+## 简介
+
+DeepSeek Harness plugin: the claude-slides skill. The agent writes editable slide decks as files and opens them in a local slide editor.
+
+## 官网
+
+- 官网：https://github.com/tanglei168/T-skills
+- 源码仓库：git+https://github.com/tanglei168/T-skills.git
+- npm 页面：https://www.npmjs.com/package/@leotang92/dsh-claude-slides
+
+## 历史版本号
+
+- 当前版本：0.1.3
+
+- 0.0.0-stage
+- 0.1.0
+- 0.1.1
+- 0.1.2
+- 0.1.3
+
+## 获取地址
+
+- npm 安装：`npm install @leotang92/dsh-claude-slides`
+- npm registry：https://registry.npmjs.org/@leotang92/dsh-claude-slides
+- Node 要求：>=20

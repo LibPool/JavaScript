@@ -1,0 +1,25 @@
+# @ohos-ports/pupakit.common
+
+> 标签: angular, common, library, utilities
+
+## 简介
+
+PupaKit Common
+
+## 官网
+
+- 官网：https://github.com/bimeister/pupakit
+- 源码仓库：git+https://github.com/bimeister/pupakit.git
+- npm 页面：https://www.npmjs.com/package/@ohos-ports/pupakit.common
+
+## 历史版本号
+
+- 当前版本：1.0.1-beta.1
+
+- 0.0.0-stage
+- 1.0.1-beta.1
+
+## 获取地址
+
+- npm 安装：`npm install @ohos-ports/pupakit.common`
+- npm registry：https://registry.npmjs.org/@ohos-ports/pupakit.common

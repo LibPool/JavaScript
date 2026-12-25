@@ -1,0 +1,31 @@
+# @kannmu/dsh-codex-mode
+
+> 标签: bash, deepseek-harness, dsh-agent-preset, dsh-bundle, powershell
+
+## 简介
+
+A Codex-compatible DeepSeek Harness preset with native shell, apply_patch, image viewing, user questions and private session archives
+
+## 官网
+
+- 官网：https://github.com/Kannmu/dsh-codex-mode#readme
+- 源码仓库：git+https://github.com/Kannmu/dsh-codex-mode.git
+- npm 页面：https://www.npmjs.com/package/@kannmu/dsh-codex-mode
+
+## 历史版本号
+
+- 当前版本：0.6.4
+
+- 0.0.0-stage
+- 0.5.0
+- 0.5.1
+- 0.6.0
+- 0.6.1
+- 0.6.2
+- 0.6.3
+- 0.6.4
+
+## 获取地址
+
+- npm 安装：`npm install @kannmu/dsh-codex-mode`
+- npm registry：https://registry.npmjs.org/@kannmu/dsh-codex-mode

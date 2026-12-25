@@ -1,0 +1,26 @@
+# @lean-plugin/runtime
+
+> 标签: JavaScript
+
+## 简介
+
+Lean and Lake executables and a Node.js API for the official Lean runtime.
+
+## 官网
+
+- 源码仓库：git+https://github.com/ririnto/lean-plugin.git
+- npm 页面：https://www.npmjs.com/package/@lean-plugin/runtime
+
+## 历史版本号
+
+- 当前版本：4.38.0-rc2.1
+
+- 0.0.0-stage
+- 4.38.0-nightly-2026-12-09.1
+- 4.38.0-rc2.1
+
+## 获取地址
+
+- npm 安装：`npm install @lean-plugin/runtime`
+- npm registry：https://registry.npmjs.org/@lean-plugin/runtime
+- Node 要求：>=24

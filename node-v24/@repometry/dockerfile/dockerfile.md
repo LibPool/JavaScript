@@ -1,0 +1,31 @@
+# @repometry/dockerfile
+
+> 标签: dockerfile, repometry, security
+
+## 简介
+
+Dockerfile security checks for Repometry
+
+## 官网
+
+- 官网：https://github.com/idleware/repometry#readme
+- 源码仓库：git+https://github.com/idleware/repometry.git
+- npm 页面：https://www.npmjs.com/package/@repometry/dockerfile
+
+## 历史版本号
+
+- 当前版本：0.0.4
+
+- 0.0.0
+- 0.0.0-dev.0
+- 0.0.0-stage
+- 0.0.1
+- 0.0.2
+- 0.0.3
+- 0.0.4
+
+## 获取地址
+
+- npm 安装：`npm install @repometry/dockerfile`
+- npm registry：https://registry.npmjs.org/@repometry/dockerfile
+- Node 要求：>=24

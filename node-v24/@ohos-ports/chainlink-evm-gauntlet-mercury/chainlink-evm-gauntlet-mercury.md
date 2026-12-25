@@ -1,0 +1,25 @@
+# @ohos-ports/chainlink-evm-gauntlet-mercury
+
+> 标签: cli, harmonyos, openharmony, typescript
+
+## 简介
+
+EVM Gauntlet Mercury
+
+## 官网
+
+- 官网：https://github.com/ohos-ports/ohos-ports#readme
+- 源码仓库：git+https://github.com/ohos-ports/ohos-ports.git
+- npm 页面：https://www.npmjs.com/package/@ohos-ports/chainlink-evm-gauntlet-mercury
+
+## 历史版本号
+
+- 当前版本：16.1.0-beta.0
+
+- 0.0.0-stage
+- 16.1.0-beta.0
+
+## 获取地址
+
+- npm 安装：`npm install @ohos-ports/chainlink-evm-gauntlet-mercury`
+- npm registry：https://registry.npmjs.org/@ohos-ports/chainlink-evm-gauntlet-mercury

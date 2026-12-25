@@ -1,0 +1,25 @@
+# @roll-kit/browser
+
+> 标签: JavaScript
+
+## 简介
+
+Browser SDK for rollkit feature flags: client-key evaluation, identify, polling and stream hints, persisted cache.
+
+## 官网
+
+- 源码仓库：git+https://github.com/catesworks/rollkit.git
+- npm 页面：https://www.npmjs.com/package/@roll-kit/browser
+
+## 历史版本号
+
+- 当前版本：0.1.0
+
+- 0.0.0
+- 0.0.0-stage
+- 0.1.0
+
+## 获取地址
+
+- npm 安装：`npm install @roll-kit/browser`
+- npm registry：https://registry.npmjs.org/@roll-kit/browser

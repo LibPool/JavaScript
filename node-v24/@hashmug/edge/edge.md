@@ -1,0 +1,25 @@
+# @hashmug/edge
+
+> 标签: avatar, deterministic, ethereum, hash, identicon, svg, wallet
+
+## 简介
+
+HTTP avatar endpoint (Hono). Runs on Cloudflare Workers, Node, Deno, Bun.
+
+## 官网
+
+- 官网：https://github.com/uxBrad/HashMug#readme
+- 源码仓库：git+https://github.com/uxBrad/HashMug.git
+- npm 页面：https://www.npmjs.com/package/@hashmug/edge
+
+## 历史版本号
+
+- 当前版本：0.1.0
+
+- 0.0.0-stage
+- 0.1.0
+
+## 获取地址
+
+- npm 安装：`npm install @hashmug/edge`
+- npm registry：https://registry.npmjs.org/@hashmug/edge
