@@ -1,0 +1,25 @@
+# @lvy-jsd/dsh-tool-ultra-pack-gc
+
+> 标签: artifacts, cleanup, deepseek-harness, dsh, dsh-tool-ultra, gc, tools
+
+## 简介
+
+Tool Ultra artifact and media garbage collection pack: date-partitioned retention and LRU disk cleanup.
+
+## 官网
+
+- 官网：https://github.com/lvy-jsd/dsh-tool-ultra#readme
+- 源码仓库：git+https://github.com/lvy-jsd/dsh-tool-ultra.git
+- npm 页面：https://www.npmjs.com/package/@lvy-jsd/dsh-tool-ultra-pack-gc
+
+## 历史版本号
+
+- 当前版本：0.5.0
+
+- 0.0.0-stage
+- 0.5.0
+
+## 获取地址
+
+- npm 安装：`npm install @lvy-jsd/dsh-tool-ultra-pack-gc`
+- npm registry：https://registry.npmjs.org/@lvy-jsd/dsh-tool-ultra-pack-gc

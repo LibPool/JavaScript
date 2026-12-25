@@ -1,0 +1,35 @@
+# @fishbelly/form-morph
+
+> 标签: arco-design, designer, dynamic-form, form, form-builder, schema, vue, vue3
+
+## 简介
+
+Vue 3 动态表单引擎：Schema 驱动、UI 框架无关，内置渲染器、可视化设计器与插件体系
+
+## 官网
+
+- 官网：https://form-morph.pengbin.online/
+- 源码仓库：https://gitee.com/fishbelly/form-morph.git
+- npm 页面：https://www.npmjs.com/package/@fishbelly/form-morph
+
+## 历史版本号
+
+- 当前版本：0.7.0
+
+- 0.1.0
+- 0.1.1
+- 0.1.2
+- 0.2.0
+- 0.2.1
+- 0.2.2
+- 0.3.0
+- 0.4.0
+- 0.4.1
+- 0.5.0
+- 0.6.0
+- 0.7.0
+
+## 获取地址
+
+- npm 安装：`npm install @fishbelly/form-morph`
+- npm registry：https://registry.npmjs.org/@fishbelly/form-morph

@@ -1,0 +1,35 @@
+# @gyblos/seller-win32-x64
+
+> 标签: JavaScript
+
+## 简介
+
+The Gyblos seller for win32-x64; installed by the gyblos package.
+
+## 官网
+
+- 官网：https://gyblos.com
+- 源码仓库：git+https://github.com/Gyblos/gyblos-node.git
+- npm 页面：https://www.npmjs.com/package/@gyblos/seller-win32-x64
+
+## 历史版本号
+
+- 当前版本：0.1.0-beta.19
+
+- 0.1.0-beta.10
+- 0.1.0-beta.11
+- 0.1.0-beta.12
+- 0.1.0-beta.13
+- 0.1.0-beta.14
+- 0.1.0-beta.15
+- 0.1.0-beta.16
+- 0.1.0-beta.17
+- 0.1.0-beta.18
+- 0.1.0-beta.19
+- 0.1.0-beta.8
+- 0.1.0-beta.9
+
+## 获取地址
+
+- npm 安装：`npm install @gyblos/seller-win32-x64`
+- npm registry：https://registry.npmjs.org/@gyblos/seller-win32-x64

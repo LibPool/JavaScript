@@ -1,0 +1,26 @@
+# sparkai-team-kit
+
+> 标签: adil, adil boilerplate, admin dashboard, ai app starter, ai backend, ai boilerplate, ai saas starter, boilerplate, cli, create app, dashboard template, docker, docker compose, flask, flask boilerplate, full stack boilerplate, fullstack starter, jwt auth, logical adil, logical-adil, mongodb, mongoose, mysql, nestjs, nestjs boilerplate, nestjs starter, next.js starter, nextjs, nextjs boilerplate, postgresql, prisma, project generator, python, react, react boilerplate, scaffold, spark ai, spark ai boilerplate, spark ai team kit, spark-ai, sparkai, sparkai boilerplate, sparkai-team-kit, starter, starter kit, template, typescript, vite
+
+## 简介
+
+Spark AI boilerplate by Logical Adil: create a full-stack AI app in one step. Next.js or React frontend, NestJS backend, Flask AI backend, MySQL / PostgreSQL / MongoDB, Docker, from a few questions in your terminal.
+
+## 官网
+
+- 官网：https://github.com/logical-Adil/sparkai-team-kit#readme
+- 源码仓库：git+https://github.com/logical-Adil/sparkai-team-kit.git
+- npm 页面：https://www.npmjs.com/package/sparkai-team-kit
+
+## 历史版本号
+
+- 当前版本：0.1.0
+
+- 0.0.0-stage
+- 0.1.0
+
+## 获取地址
+
+- npm 安装：`npm install sparkai-team-kit`
+- npm registry：https://registry.npmjs.org/sparkai-team-kit
+- Node 要求：>=20

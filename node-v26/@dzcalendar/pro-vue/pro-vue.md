@@ -1,0 +1,24 @@
+# @dzcalendar/pro-vue
+
+> 标签: agenda, calendar, dst, events, scheduler, temporal, timezone
+
+## 简介
+
+DzCalendar Pro for Vue 3.4 and 3.5: useEventEditor (the event and recurrence editor, loaded on its first opening) and useDzExport (printing, PDF, PNG, XLSX, CSV, ICS, loaded on first use). The timeline views come with `import '@dzcalendar/pro'`. MIT.
+
+## 官网
+
+- npm 页面：https://www.npmjs.com/package/@dzcalendar/pro-vue
+
+## 历史版本号
+
+- 当前版本：1.1.0
+
+- 0.0.0-stage
+- 1.0.0
+- 1.1.0
+
+## 获取地址
+
+- npm 安装：`npm install @dzcalendar/pro-vue`
+- npm registry：https://registry.npmjs.org/@dzcalendar/pro-vue

@@ -1,0 +1,29 @@
+# @ivlev-dev/silent-validation
+
+> 标签: class-validator, decorators, i18n, typescript, validation
+
+## 简介
+
+Class-based validation with stage 3 decorators, custom messages and i18n
+
+## 官网
+
+- 官网：https://github.com/ivlev-dev/silent-framework#readme
+- 源码仓库：git+https://github.com/ivlev-dev/silent-framework.git
+- npm 页面：https://www.npmjs.com/package/@ivlev-dev/silent-validation
+
+## 历史版本号
+
+- 当前版本：0.14.0
+
+- 0.0.0-stage
+- 0.12.0
+- 0.13.0
+- 0.13.1
+- 0.14.0
+
+## 获取地址
+
+- npm 安装：`npm install @ivlev-dev/silent-validation`
+- npm registry：https://registry.npmjs.org/@ivlev-dev/silent-validation
+- Node 要求：>=22

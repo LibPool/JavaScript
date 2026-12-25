@@ -1,0 +1,32 @@
+# @lyzz0612/1panel-agent-cli
+
+> 标签: 1panel, agent, cli, devops, skill
+
+## 简介
+
+Agent-oriented CLI + skill for managing 1Panel v2 panels via the official API
+
+## 官网
+
+- 官网：https://github.com/lyzz0612/1panel-agent-cli#readme
+- 源码仓库：git+https://github.com/lyzz0612/1panel-agent-cli.git
+- npm 页面：https://www.npmjs.com/package/@lyzz0612/1panel-agent-cli
+
+## 历史版本号
+
+- 当前版本：2.1.2
+
+- 0.0.0-stage
+- 0.6.0
+- 1.0.0
+- 2.0.0
+- 2.0.1
+- 2.1.0
+- 2.1.1
+- 2.1.2
+
+## 获取地址
+
+- npm 安装：`npm install @lyzz0612/1panel-agent-cli`
+- npm registry：https://registry.npmjs.org/@lyzz0612/1panel-agent-cli
+- Node 要求：>=16

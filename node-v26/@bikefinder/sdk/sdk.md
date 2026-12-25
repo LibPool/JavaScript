@@ -1,0 +1,37 @@
+# @bikefinder/sdk
+
+> 标签: JavaScript
+
+## 简介
+
+Typed HTTP and WebSocket client for BikeFinder.
+
+## 官网
+
+- 官网：https://github.com/bikefinder/aws_cloud#readme
+- 源码仓库：git+https://github.com/bikefinder/aws_cloud.git
+- npm 页面：https://www.npmjs.com/package/@bikefinder/sdk
+
+## 历史版本号
+
+- 当前版本：0.91.0
+
+- 0.80.0
+- 0.81.0
+- 0.82.0
+- 0.83.0
+- 0.84.0
+- 0.85.0
+- 0.86.0
+- 0.87.0
+- 0.88.0
+- 0.89.0
+- 0.90.0
+- 0.91.0
+- 共 78 个版本，完整清单见 npm registry。
+
+## 获取地址
+
+- npm 安装：`npm install @bikefinder/sdk`
+- npm registry：https://registry.npmjs.org/@bikefinder/sdk
+- Node 要求：>=22.18.0

@@ -1,0 +1,31 @@
+# @adoctra/editor-vue
+
+> 标签: asciidoc, editor, vue
+
+## 简介
+
+Vue 3 bindings of the adoctra AsciiDoc editor.
+
+## 官网
+
+- 官网：https://adoctra.org/en/editor.html
+- 源码仓库：git+https://github.com/avskor/adoctra.git
+- npm 页面：https://www.npmjs.com/package/@adoctra/editor-vue
+
+## 历史版本号
+
+- 当前版本：0.1.0
+
+- 0.0.0-stage
+- 0.0.10
+- 0.0.5
+- 0.0.6
+- 0.0.7
+- 0.0.8
+- 0.0.9
+- 0.1.0
+
+## 获取地址
+
+- npm 安装：`npm install @adoctra/editor-vue`
+- npm registry：https://registry.npmjs.org/@adoctra/editor-vue

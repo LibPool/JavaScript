@@ -1,0 +1,25 @@
+# @dhruv2mars/javelin-linux-x64
+
+> 标签: JavaScript
+
+## 简介
+
+Javelin's native binaries for linux-x64
+
+## 官网
+
+- 官网：https://javelin-codes.vercel.app
+- 源码仓库：https://entire.com/et/dhruv2mars/javelin
+- npm 页面：https://www.npmjs.com/package/@dhruv2mars/javelin-linux-x64
+
+## 历史版本号
+
+- 当前版本：0.1.0-alpha.2
+
+- 0.0.0-stage
+- 0.1.0-alpha.2
+
+## 获取地址
+
+- npm 安装：`npm install @dhruv2mars/javelin-linux-x64`
+- npm registry：https://registry.npmjs.org/@dhruv2mars/javelin-linux-x64

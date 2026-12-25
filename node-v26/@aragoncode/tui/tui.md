@@ -1,0 +1,30 @@
+# @aragoncode/tui
+
+> 标签: agent, ai-agent, aragonagent, ink, terminal, tui
+
+## 简介
+
+AragonAgent terminal runtime — Ink components, terminal I/O protocols, and the view model plus pure domain helpers (config schema, patch parsing, semver) shared with the aragon CLI. Internal package: subpaths are not a stable public API.
+
+## 官网
+
+- 官网：https://github.com/xdrshjr/AragonAgent#readme
+- 源码仓库：git+https://github.com/xdrshjr/AragonAgent.git
+- npm 页面：https://www.npmjs.com/package/@aragoncode/tui
+
+## 历史版本号
+
+- 当前版本：0.0.41
+
+- 0.0.0-stage
+- 0.0.37
+- 0.0.38
+- 0.0.39
+- 0.0.40
+- 0.0.41
+
+## 获取地址
+
+- npm 安装：`npm install @aragoncode/tui`
+- npm registry：https://registry.npmjs.org/@aragoncode/tui
+- Node 要求：>=18

@@ -1,0 +1,25 @@
+# @deckpane/pixel-buddy
+
+> 标签: JavaScript
+
+## 简介
+
+A pixel desktop pet that reacts to CPU and memory load, with petting, water tracking and leveling up.
+
+## 官网
+
+- npm 页面：https://www.npmjs.com/package/@deckpane/pixel-buddy
+
+## 历史版本号
+
+- 当前版本：1.1.0
+
+- 0.0.0-stage
+- 1.0.0
+- 1.0.1
+- 1.1.0
+
+## 获取地址
+
+- npm 安装：`npm install @deckpane/pixel-buddy`
+- npm registry：https://registry.npmjs.org/@deckpane/pixel-buddy

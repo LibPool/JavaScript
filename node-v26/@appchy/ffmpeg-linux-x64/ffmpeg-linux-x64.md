@@ -1,0 +1,23 @@
+# @appchy/ffmpeg-linux-x64
+
+> 标签: JavaScript
+
+## 简介
+
+ffmpeg 7.0.2 for Linux x64 - the static build crispy runs (ffmpeg-static's b6.1.1), with its own licence
+
+## 官网
+
+- npm 页面：https://www.npmjs.com/package/@appchy/ffmpeg-linux-x64
+
+## 历史版本号
+
+- 当前版本：6.1.1
+
+- 0.0.0-stage
+- 6.1.1
+
+## 获取地址
+
+- npm 安装：`npm install @appchy/ffmpeg-linux-x64`
+- npm registry：https://registry.npmjs.org/@appchy/ffmpeg-linux-x64

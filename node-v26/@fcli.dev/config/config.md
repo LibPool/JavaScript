@@ -1,0 +1,26 @@
+# @fcli.dev/config
+
+> 标签: cli, fcli, fcli-uck, uck
+
+## 简介
+
+f uck: edit f.config.json via JSONPath
+
+## 官网
+
+- 官网：https://github.com/fclidev/fcli-ucks#readme
+- 源码仓库：git+https://github.com/fclidev/fcli-ucks.git
+- npm 页面：https://www.npmjs.com/package/@fcli.dev/config
+
+## 历史版本号
+
+- 当前版本：0.4.3
+
+- 0.0.0-stage
+- 0.4.2
+- 0.4.3
+
+## 获取地址
+
+- npm 安装：`npm install @fcli.dev/config`
+- npm registry：https://registry.npmjs.org/@fcli.dev/config

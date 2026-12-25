@@ -1,0 +1,30 @@
+# @hds-solutions/laravel-echo-appsync
+
+> 标签: appsync, appsync-events, aws, broadcasting, laravel, laravel-echo, websockets
+
+## 简介
+
+Laravel Echo connector for AWS AppSync Events
+
+## 官网
+
+- 官网：https://github.com/hschimpf/laravel-appsync-events/tree/main/js
+- 源码仓库：git+https://github.com/hschimpf/laravel-appsync-events.git
+- npm 页面：https://www.npmjs.com/package/@hds-solutions/laravel-echo-appsync
+
+## 历史版本号
+
+- 当前版本：0.2.1
+
+- 0.0.0-stage
+- 0.1.0
+- 0.1.1
+- 0.1.2
+- 0.2.0
+- 0.2.1
+
+## 获取地址
+
+- npm 安装：`npm install @hds-solutions/laravel-echo-appsync`
+- npm registry：https://registry.npmjs.org/@hds-solutions/laravel-echo-appsync
+- Node 要求：>=22

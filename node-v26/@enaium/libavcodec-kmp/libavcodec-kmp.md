@@ -1,0 +1,27 @@
+# @enaium/libavcodec-kmp
+
+> 标签: audio, ffmpeg, libavcodec, video, wasm, webassembly
+
+## 简介
+
+Emscripten-compiled FFmpeg libavcodec module and JS glue for ffmpeg-kmp
+
+## 官网
+
+- 官网：https://github.com/Enaium/ffmpeg-kmp
+- 源码仓库：git+https://github.com/Enaium/ffmpeg-kmp.git
+- npm 页面：https://www.npmjs.com/package/@enaium/libavcodec-kmp
+
+## 历史版本号
+
+- 当前版本：1.0.1-fixed.9.1.0
+
+- 0.0.0-stage
+- 1.0.1-fixed.9.0.2
+- 1.0.1-fixed.9.1.0
+- 9.0.2-1
+
+## 获取地址
+
+- npm 安装：`npm install @enaium/libavcodec-kmp`
+- npm registry：https://registry.npmjs.org/@enaium/libavcodec-kmp

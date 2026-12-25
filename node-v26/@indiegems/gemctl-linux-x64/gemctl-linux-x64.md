@@ -1,0 +1,33 @@
+# @indiegems/gemctl-linux-x64
+
+> 标签: JavaScript
+
+## 简介
+
+Make browser games for Gem Arcade from the command line: the Linux x64 binary of @indiegems/gemctl
+
+## 官网
+
+- npm 页面：https://www.npmjs.com/package/@indiegems/gemctl-linux-x64
+
+## 历史版本号
+
+- 当前版本：3.33.521
+
+- 3.33.510
+- 3.33.511
+- 3.33.512
+- 3.33.513
+- 3.33.514
+- 3.33.515
+- 3.33.516
+- 3.33.517
+- 3.33.518
+- 3.33.519
+- 3.33.520
+- 3.33.521
+
+## 获取地址
+
+- npm 安装：`npm install @indiegems/gemctl-linux-x64`
+- npm registry：https://registry.npmjs.org/@indiegems/gemctl-linux-x64

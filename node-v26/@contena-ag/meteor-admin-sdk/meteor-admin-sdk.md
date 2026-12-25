@@ -1,0 +1,26 @@
+# @contena-ag/meteor-admin-sdk
+
+> 标签: admin, app, bridge, contena, iframe, sdk
+
+## 简介
+
+The Meteor SDK for the Contena Administration.
+
+## 官网
+
+- 官网：https://github.com/contena-cms/meteor#readme
+- 源码仓库：git+https://github.com/contena-cms/meteor.git
+- npm 页面：https://www.npmjs.com/package/@contena-ag/meteor-admin-sdk
+
+## 历史版本号
+
+- 当前版本：6.15.1
+
+- 0.0.0-stage
+- 6.15.0
+- 6.15.1
+
+## 获取地址
+
+- npm 安装：`npm install @contena-ag/meteor-admin-sdk`
+- npm registry：https://registry.npmjs.org/@contena-ag/meteor-admin-sdk
