@@ -1,0 +1,31 @@
+# mathwright
+
+> 标签: latex, math, mathml, napi, pdf, svg, tex, typesetting
+
+## 简介
+
+Unscoped Mathwright package forwarding to @mathwright/core
+
+## 官网
+
+- 官网：https://lipen.github.io/mathwright/
+- 源码仓库：git+https://github.com/Lipen/mathwright.git
+- npm 页面：https://www.npmjs.com/package/mathwright
+
+## 历史版本号
+
+- 当前版本：0.5.0
+
+- 0.0.0
+- 0.0.0-stage
+- 0.1.0
+- 0.2.0
+- 0.3.0
+- 0.4.0
+- 0.5.0
+
+## 获取地址
+
+- npm 安装：`npm install mathwright`
+- npm registry：https://registry.npmjs.org/mathwright
+- Node 要求：>= 18

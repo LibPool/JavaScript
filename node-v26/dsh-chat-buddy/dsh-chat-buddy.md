@@ -1,0 +1,28 @@
+# dsh-chat-buddy
+
+> 标签: chat-buddy, cordis, deepseek, deepseek-harness, dsh, plugin, web-companion
+
+## 简介
+
+DeepSeek web chat buddy for DeepSeek Harness (DSH)
+
+## 官网
+
+- 官网：https://github.com/mycherish/dsh-deepseek-companion#readme
+- 源码仓库：git+https://github.com/mycherish/dsh-deepseek-companion.git
+- npm 页面：https://www.npmjs.com/package/dsh-chat-buddy
+
+## 历史版本号
+
+- 当前版本：0.1.3
+
+- 0.0.0-stage
+- 0.1.1
+- 0.1.2
+- 0.1.3
+
+## 获取地址
+
+- npm 安装：`npm install dsh-chat-buddy`
+- npm registry：https://registry.npmjs.org/dsh-chat-buddy
+- Node 要求：>=22

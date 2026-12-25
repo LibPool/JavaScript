@@ -1,0 +1,26 @@
+# svet-files-git
+
+> 标签: JavaScript
+
+## 简介
+
+Git-tracked text selection and content snapshots for Svet.
+
+## 官网
+
+- 官网：https://github.com/dblock/svet#readme
+- 源码仓库：git+https://github.com/dblock/svet.git
+- npm 页面：https://www.npmjs.com/package/svet-files-git
+
+## 历史版本号
+
+- 当前版本：0.1.0
+
+- 0.0.0-stage
+- 0.1.0
+
+## 获取地址
+
+- npm 安装：`npm install svet-files-git`
+- npm registry：https://registry.npmjs.org/svet-files-git
+- Node 要求：>=22.18.0

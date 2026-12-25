@@ -1,0 +1,23 @@
+# takumo-aegis
+
+> 标签: agent, guard, policy, regex, security
+
+## 简介
+
+A command-policy guard: allow/deny patterns with regex validation, so agents under your control can't run what aegis forbids.
+
+## 官网
+
+- npm 页面：https://www.npmjs.com/package/takumo-aegis
+
+## 历史版本号
+
+- 当前版本：0.1.0
+
+- 0.0.0-stage
+- 0.1.0
+
+## 获取地址
+
+- npm 安装：`npm install takumo-aegis`
+- npm registry：https://registry.npmjs.org/takumo-aegis

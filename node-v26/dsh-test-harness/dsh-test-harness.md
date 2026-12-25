@@ -1,0 +1,28 @@
+# dsh-test-harness
+
+> 标签: ci, compatibility-matrix, cordis, deepseek, deepseek-harness, dsh, dsh-plugin, github-action, install-smoke, junit, plugin-testing
+
+## 简介
+
+Standalone install-and-smoke test drives for DeepSeek Harness plugins: run a target in a throwaway DSH_HOME, assert the bundle patch and boot, and emit a frozen-schema JSON record plus Markdown/JUnit CI reports — no DSH runtime required to start.
+
+## 官网
+
+- 官网：https://github.com/PerryLink/dsh-test-harness#readme
+- 源码仓库：git+https://github.com/PerryLink/dsh-test-harness.git
+- npm 页面：https://www.npmjs.com/package/dsh-test-harness
+
+## 历史版本号
+
+- 当前版本：0.1.15
+
+- 0.0.0-stage
+- 0.1.13
+- 0.1.14
+- 0.1.15
+
+## 获取地址
+
+- npm 安装：`npm install dsh-test-harness`
+- npm registry：https://registry.npmjs.org/dsh-test-harness
+- Node 要求：>=24.9.0 <25

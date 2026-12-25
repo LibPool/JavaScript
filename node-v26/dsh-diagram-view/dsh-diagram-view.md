@@ -1,0 +1,28 @@
+# dsh-diagram-view
+
+> 标签: abc-notation, abcjs, callout, deepseek, deepseek-harness, diagram, dot, dsh, dsh-bundle, dsh-plugin, echarts, fence, flowchart, gallery, github-alerts, graphviz, katex, markdown, markmap, math, mermaid, mindmap, molecule, plantuml, sequence-diagram, smiles, uml, visualization, wavedrom
+
+## 简介
+
+Session-wide full-screen diagram gallery for DeepSeek Harness: every mermaid, echarts, Graphviz, markmap, ABC, SMILES, PlantUML and math diagram plus chat images in one album - keyboard/mouse/touch paging, zoom and pan, immersive mode, Ctrl+C PNG copy, SV
+
+## 官网
+
+- 官网：https://github.com/heartacker/dsh-diagram-view#readme
+- 源码仓库：git+https://github.com/heartacker/dsh-diagram-view.git
+- npm 页面：https://www.npmjs.com/package/dsh-diagram-view
+
+## 历史版本号
+
+- 当前版本：1.19.0
+
+- 0.0.0-stage
+- 1.15.5
+- 1.15.6
+- 1.15.7
+- 1.19.0
+
+## 获取地址
+
+- npm 安装：`npm install dsh-diagram-view`
+- npm registry：https://registry.npmjs.org/dsh-diagram-view

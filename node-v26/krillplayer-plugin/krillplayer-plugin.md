@@ -1,0 +1,35 @@
+# krillplayer-plugin
+
+> 标签: JavaScript
+
+## 简介
+
+Write, pack, record and test KrillPlayer source plugins on the App's own QuickJS-ng engine, with an AI skill.
+
+## 官网
+
+- 官网：https://krillplayer.kami.asia
+- npm 页面：https://www.npmjs.com/package/krillplayer-plugin
+
+## 历史版本号
+
+- 当前版本：0.10.0
+
+- 0.0.0-stage
+- 0.1.0
+- 0.1.1
+- 0.10.0
+- 0.2.0
+- 0.3.0
+- 0.4.0
+- 0.5.0
+- 0.6.0
+- 0.7.0
+- 0.8.0
+- 0.9.0
+
+## 获取地址
+
+- npm 安装：`npm install krillplayer-plugin`
+- npm registry：https://registry.npmjs.org/krillplayer-plugin
+- Node 要求：>=22.18.0
