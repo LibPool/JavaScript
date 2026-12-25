@@ -1,0 +1,35 @@
+# @hopeplayer/vue
+
+> 标签: ads, airplay, chromecast, custom-element, hls, hopeplayer, html5-video, ima, m3u8, monetization, nuxt, player, prebid, shadow-dom, subtitles, vast, video, video-player, vmap, vue, vue-component, vue3, web-component
+
+## 简介
+
+Thin Vue 3 wrapper around <hope-player> (@hopeplayer/core) — prop/event bridge only, no state duplication
+
+## 官网
+
+- 官网：https://umutyaldiz.com/hopecoreplayer
+- 源码仓库：git+https://github.com/umutyaldiz/hopecoreplayer.git
+- npm 页面：https://www.npmjs.com/package/@hopeplayer/vue
+
+## 历史版本号
+
+- 当前版本：1.23.1
+
+- 1.3.0
+- 1.3.1
+- 1.4.0
+- 1.5.0
+- 1.6.0
+- 1.7.0
+- 1.7.1
+- 1.7.2
+- 1.8.0
+- 1.8.1
+- 1.9.0
+- 1.9.1
+
+## 获取地址
+
+- npm 安装：`npm install @hopeplayer/vue`
+- npm registry：https://registry.npmjs.org/@hopeplayer/vue

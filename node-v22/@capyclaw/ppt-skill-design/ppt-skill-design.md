@@ -1,0 +1,29 @@
+# @capyclaw/ppt-skill-design
+
+> 标签: JavaScript
+
+## 简介
+
+PPT skill：design token、版式、反 AI slop；只做视觉决策。
+
+## 官网
+
+- 官网：https://github.com/Maple496/capyclaw/tree/main/extensions/bridges/ppt-bridge/plugin/capyclaw-ppt-skill-design#readme
+- 源码仓库：git+https://github.com/Maple496/capyclaw.git
+- npm 页面：https://www.npmjs.com/package/@capyclaw/ppt-skill-design
+
+## 历史版本号
+
+- 当前版本：2.2.3
+
+- 0.0.0-stage
+- 2.2.0
+- 2.2.1
+- 2.2.2
+- 2.2.3
+
+## 获取地址
+
+- npm 安装：`npm install @capyclaw/ppt-skill-design`
+- npm registry：https://registry.npmjs.org/@capyclaw/ppt-skill-design
+- Node 要求：>=18

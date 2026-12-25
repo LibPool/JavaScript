@@ -1,0 +1,30 @@
+# @continuumdao/quantlib
+
+> 标签: JavaScript
+
+## 简介
+
+Option pricing and snapshot replay for Derive and Rysk. Black-76, binomial trees, smile-gated Heston, raw SVI, SABR, SSVI, and a tested market-maker surface.
+
+## 官网
+
+- 官网：https://github.com/Selqui/continuumdao-plugins#readme
+- 源码仓库：git+https://github.com/Selqui/continuumdao-plugins.git
+- npm 页面：https://www.npmjs.com/package/@continuumdao/quantlib
+
+## 历史版本号
+
+- 当前版本：0.3.2
+
+- 0.0.0-stage
+- 0.1.0
+- 0.2.0
+- 0.3.0
+- 0.3.1
+- 0.3.2
+
+## 获取地址
+
+- npm 安装：`npm install @continuumdao/quantlib`
+- npm registry：https://registry.npmjs.org/@continuumdao/quantlib
+- Node 要求：>=22

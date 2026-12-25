@@ -1,0 +1,26 @@
+# @bundt/waavy
+
+> 标签: bun, hydration, react, server-rendering, ssr, waavy
+
+## 简介
+
+React SSR for non-JavaScript server environments.
+
+## 官网
+
+- 官网：https://github.com/mega-blastoise/bundt/tree/main/packages/waavy
+- 源码仓库：git+https://github.com/mega-blastoise/bundt.git
+- npm 页面：https://www.npmjs.com/package/@bundt/waavy
+
+## 历史版本号
+
+- 当前版本：0.3.1
+
+- 0.0.0-stage
+- 0.3.0
+- 0.3.1
+
+## 获取地址
+
+- npm 安装：`npm install @bundt/waavy`
+- npm registry：https://registry.npmjs.org/@bundt/waavy

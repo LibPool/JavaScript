@@ -1,0 +1,28 @@
+# tattlr-linux-arm64
+
+> 标签: JavaScript
+
+## 简介
+
+The tattlr binary for linux arm64. Install tattlr instead of this.
+
+## 官网
+
+- 官网：https://github.com/kaygaaf/tattlr
+- 源码仓库：git+https://github.com/kaygaaf/tattlr.git
+- npm 页面：https://www.npmjs.com/package/tattlr-linux-arm64
+
+## 历史版本号
+
+- 当前版本：0.3.0
+
+- 0.0.0-stage
+- 0.1.0
+- 0.1.1
+- 0.2.0
+- 0.3.0
+
+## 获取地址
+
+- npm 安装：`npm install tattlr-linux-arm64`
+- npm registry：https://registry.npmjs.org/tattlr-linux-arm64

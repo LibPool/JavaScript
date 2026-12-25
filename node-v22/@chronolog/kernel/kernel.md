@@ -1,0 +1,36 @@
+# @chronolog/kernel
+
+> 标签: chronolog, crdt, fuel, negentropy, wasm
+
+## 简介
+
+Chronolog sovereign kernel primitives: height-stratified settlement clocks, 3-layer fuel, and Negentropy reconciliation
+
+## 官网
+
+- 官网：https://github.com/werg/chronolog#readme
+- 源码仓库：git+https://github.com/werg/chronolog.git
+- npm 页面：https://www.npmjs.com/package/@chronolog/kernel
+
+## 历史版本号
+
+- 当前版本：0.3.13
+
+- 0.3.10
+- 0.3.11
+- 0.3.12
+- 0.3.13
+- 0.3.2
+- 0.3.3
+- 0.3.4
+- 0.3.5
+- 0.3.6
+- 0.3.7
+- 0.3.8
+- 0.3.9
+
+## 获取地址
+
+- npm 安装：`npm install @chronolog/kernel`
+- npm registry：https://registry.npmjs.org/@chronolog/kernel
+- Node 要求：>=22.15

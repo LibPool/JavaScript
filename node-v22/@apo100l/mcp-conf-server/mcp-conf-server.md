@@ -1,0 +1,26 @@
+# @apo100l/mcp-conf-server
+
+> 标签: confluence, mcp, self-hosted
+
+## 简介
+
+MCP server for Confluence Data Center with PAT, cookie and browser SSO authentication
+
+## 官网
+
+- 官网：https://github.com/apo100l/mcp-conf-server#readme
+- 源码仓库：git+https://github.com/apo100l/mcp-conf-server.git
+- npm 页面：https://www.npmjs.com/package/@apo100l/mcp-conf-server
+
+## 历史版本号
+
+- 当前版本：0.1.1
+
+- 0.0.0-stage
+- 0.1.0
+- 0.1.1
+
+## 获取地址
+
+- npm 安装：`npm install @apo100l/mcp-conf-server`
+- npm registry：https://registry.npmjs.org/@apo100l/mcp-conf-server

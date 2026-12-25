@@ -1,0 +1,27 @@
+# @evmts/zevm-freebsd-arm64
+
+> 标签: JavaScript
+
+## 简介
+
+ZEVM native Node-API addon for FreeBSD arm64.
+
+## 官网
+
+- 官网：https://github.com/evmts/zevm#readme
+- 源码仓库：git+https://github.com/evmts/zevm.git
+- npm 页面：https://www.npmjs.com/package/@evmts/zevm-freebsd-arm64
+
+## 历史版本号
+
+- 当前版本：0.2.0
+
+- 0.0.0
+- 0.0.0-stage
+- 0.1.0
+- 0.2.0
+
+## 获取地址
+
+- npm 安装：`npm install @evmts/zevm-freebsd-arm64`
+- npm registry：https://registry.npmjs.org/@evmts/zevm-freebsd-arm64

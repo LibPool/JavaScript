@@ -1,0 +1,26 @@
+# saascustomdomains
+
+> 标签: cli, custom-domains, dns, multi-tenant, saas, saascustomdomains, ssl, tls
+
+## 简介
+
+Command line interface for SaaS Custom Domains: add custom domains with automatic SSL for your SaaS customers, check their DNS and see traffic.
+
+## 官网
+
+- 官网：https://docs.saascustomdomains.com
+- 源码仓库：git+https://github.com/saas-custom-domains/cli.git
+- npm 页面：https://www.npmjs.com/package/saascustomdomains
+
+## 历史版本号
+
+- 当前版本：0.1.0
+
+- 0.0.0-stage
+- 0.1.0
+
+## 获取地址
+
+- npm 安装：`npm install saascustomdomains`
+- npm registry：https://registry.npmjs.org/saascustomdomains
+- Node 要求：>=20

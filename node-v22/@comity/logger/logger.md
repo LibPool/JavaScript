@@ -1,0 +1,26 @@
+# @comity/logger
+
+> 标签: comity, comityjs, logger, logging, typescript
+
+## 简介
+
+Technology-independent logging contract for Comity framework.
+
+## 官网
+
+- 官网：https://github.com/comityjs/framework#readme
+- 源码仓库：https://github.com/comityjs/framework.git
+- npm 页面：https://www.npmjs.com/package/@comity/logger
+
+## 历史版本号
+
+- 当前版本：0.10.0
+
+- 0.0.0-stage
+- 0.10.0
+
+## 获取地址
+
+- npm 安装：`npm install @comity/logger`
+- npm registry：https://registry.npmjs.org/@comity/logger
+- Node 要求：>=24.0.0

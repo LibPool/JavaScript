@@ -1,0 +1,27 @@
+# @earful-dev/sharp
+
+> 标签: earful, exif, feedback, libvips, sharp
+
+## 简介
+
+Re-encodes Earful picture attachments with sharp (libvips), so only the picture itself is kept.
+
+## 官网
+
+- 官网：https://github.com/gowtom-tech/earful/tree/main/packages/sharp#readme
+- 源码仓库：git+https://github.com/gowtom-tech/earful.git
+- npm 页面：https://www.npmjs.com/package/@earful-dev/sharp
+
+## 历史版本号
+
+- 当前版本：0.2.8
+
+- 0.0.0-stage
+- 0.2.7
+- 0.2.8
+
+## 获取地址
+
+- npm 安装：`npm install @earful-dev/sharp`
+- npm registry：https://registry.npmjs.org/@earful-dev/sharp
+- Node 要求：>=22.12

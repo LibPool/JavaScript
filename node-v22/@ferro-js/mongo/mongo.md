@@ -1,0 +1,28 @@
+# @ferro-js/mongo
+
+> 标签: bson, database, mongo, mongodb, mongoose, napi, rust
+
+## 简介
+
+High-throughput, multi-threaded MongoDB client with native Rust BSON decoding for Node.js (mongodb + tokio)
+
+## 官网
+
+- 官网：https://github.com/saniuzzaman-robin/ferro-js/tree/main/packages/mongo#readme
+- 源码仓库：git+https://github.com/saniuzzaman-robin/ferro-js.git
+- npm 页面：https://www.npmjs.com/package/@ferro-js/mongo
+
+## 历史版本号
+
+- 当前版本：1.1.0
+
+- 0.0.0-stage
+- 0.1.0
+- 1.0.0
+- 1.1.0
+
+## 获取地址
+
+- npm 安装：`npm install @ferro-js/mongo`
+- npm registry：https://registry.npmjs.org/@ferro-js/mongo
+- Node 要求：>= 18

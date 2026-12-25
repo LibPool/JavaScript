@@ -1,0 +1,24 @@
+# @ahmetyavas-moon-cli/agent-copilot
+
+> 标签: JavaScript
+
+## 简介
+
+GitHub Copilot CLI agent adapter for MOON — ~/.copilot skills + mcp-config.json
+
+## 官网
+
+- npm 页面：https://www.npmjs.com/package/@ahmetyavas-moon-cli/agent-copilot
+
+## 历史版本号
+
+- 当前版本：0.1.4
+
+- 0.0.0-stage
+- 0.1.4
+
+## 获取地址
+
+- npm 安装：`npm install @ahmetyavas-moon-cli/agent-copilot`
+- npm registry：https://registry.npmjs.org/@ahmetyavas-moon-cli/agent-copilot
+- Node 要求：>=22

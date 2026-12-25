@@ -1,0 +1,25 @@
+# @bitakit/sign-in-02
+
+> 标签: JavaScript
+
+## 简介
+
+A sign-in look for BitaKit apps: the form beside slides of pictures with a headline and a line of text.
+
+## 官网
+
+- 官网：https://github.com/mvavesal/bitakit-layouts#readme
+- 源码仓库：git+https://github.com/mvavesal/bitakit-layouts.git
+- npm 页面：https://www.npmjs.com/package/@bitakit/sign-in-02
+
+## 历史版本号
+
+- 当前版本：0.3.0
+
+- 0.0.0-stage
+- 0.3.0
+
+## 获取地址
+
+- npm 安装：`npm install @bitakit/sign-in-02`
+- npm registry：https://registry.npmjs.org/@bitakit/sign-in-02

@@ -1,0 +1,26 @@
+# @genkit-ai/openai
+
+> 标签: ai, genai, generative-ai, genkit, genkit-embedder, genkit-model, genkit-plugin, openai
+
+## 简介
+
+Genkit AI framework plugin for OpenAI APIs.
+
+## 官网
+
+- 官网：https://github.com/genkit-ai/genkit#readme
+- 源码仓库：git+https://github.com/genkit-ai/genkit.git
+- npm 页面：https://www.npmjs.com/package/@genkit-ai/openai
+
+## 历史版本号
+
+- 当前版本：2.0.0-dev.2
+
+- 0.0.0-stage
+- 2.0.0-dev.2
+
+## 获取地址
+
+- npm 安装：`npm install @genkit-ai/openai`
+- npm registry：https://registry.npmjs.org/@genkit-ai/openai
+- Node 要求：>=22.12

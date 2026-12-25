@@ -1,0 +1,28 @@
+# @1scribe/client
+
+> 标签: JavaScript
+
+## 简介
+
+1Scribe client: activate a product, keep the signed access document fresh, decide offline
+
+## 官网
+
+- 官网：https://github.com/vamsi-katta/skape#readme
+- 源码仓库：git+https://github.com/vamsi-katta/skape.git
+- npm 页面：https://www.npmjs.com/package/@1scribe/client
+
+## 历史版本号
+
+- 当前版本：2.1.0
+
+- 0.0.0-stage
+- 0.1.0
+- 0.1.1
+- 2.1.0
+
+## 获取地址
+
+- npm 安装：`npm install @1scribe/client`
+- npm registry：https://registry.npmjs.org/@1scribe/client
+- Node 要求：>=18

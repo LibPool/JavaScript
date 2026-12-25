@@ -1,0 +1,33 @@
+# @hsb_design/design-system
+
+> 标签: antigravity, dashboard, design-system, dtcg, figma, gen-ai, lovable, tokens
+
+## 简介
+
+Multi-device enterprise design system framework for analytical dashboards and Gen AI applications
+
+## 官网
+
+- npm 页面：https://www.npmjs.com/package/@hsb_design/design-system
+
+## 历史版本号
+
+- 当前版本：1.5.0
+
+- 1.3.3
+- 1.3.4
+- 1.3.5
+- 1.3.6
+- 1.3.7
+- 1.3.8
+- 1.3.9
+- 1.4.0
+- 1.4.1
+- 1.4.2
+- 1.4.3
+- 1.5.0
+
+## 获取地址
+
+- npm 安装：`npm install @hsb_design/design-system`
+- npm registry：https://registry.npmjs.org/@hsb_design/design-system

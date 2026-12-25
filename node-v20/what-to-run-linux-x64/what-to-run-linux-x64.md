@@ -1,0 +1,28 @@
+# what-to-run-linux-x64
+
+> 标签: JavaScript
+
+## 简介
+
+The what-to-run binary for linux amd64
+
+## 官网
+
+- 官网：https://github.com/zanza00/what-to-run
+- 源码仓库：git+https://github.com/zanza00/what-to-run.git
+- npm 页面：https://www.npmjs.com/package/what-to-run-linux-x64
+
+## 历史版本号
+
+- 当前版本：0.10.2
+
+- 0.0.0-stage
+- 0.10.0
+- 0.10.1
+- 0.10.2
+- 0.9.0
+
+## 获取地址
+
+- npm 安装：`npm install what-to-run-linux-x64`
+- npm registry：https://registry.npmjs.org/what-to-run-linux-x64

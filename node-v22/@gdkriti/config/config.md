@@ -1,0 +1,26 @@
+# @gdkriti/config
+
+> 标签: eslint-config, gdkriti, prettier, typescript, vitest
+
+## 简介
+
+Shared ESLint, TypeScript, Prettier and Vitest presets for the GDkriti UI ecosystem.
+
+## 官网
+
+- 官网：https://github.com/GD-0606/gdkriti-config#readme
+- 源码仓库：git+https://github.com/GD-0606/gdkriti-config.git
+- npm 页面：https://www.npmjs.com/package/@gdkriti/config
+
+## 历史版本号
+
+- 当前版本：0.1.0
+
+- 0.0.0-stage
+- 0.1.0
+
+## 获取地址
+
+- npm 安装：`npm install @gdkriti/config`
+- npm registry：https://registry.npmjs.org/@gdkriti/config
+- Node 要求：>=22

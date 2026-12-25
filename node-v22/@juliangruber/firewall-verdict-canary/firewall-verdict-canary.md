@@ -1,0 +1,23 @@
+# @juliangruber/firewall-verdict-canary
+
+> 标签: JavaScript
+
+## 简介
+
+Test probe for Socket Firewall verdict propagation. Contains no code; do not install.
+
+## 官网
+
+- npm 页面：https://www.npmjs.com/package/@juliangruber/firewall-verdict-canary
+
+## 历史版本号
+
+- 当前版本：1.0.0
+
+- 0.0.0-stage
+- 1.0.0
+
+## 获取地址
+
+- npm 安装：`npm install @juliangruber/firewall-verdict-canary`
+- npm registry：https://registry.npmjs.org/@juliangruber/firewall-verdict-canary
