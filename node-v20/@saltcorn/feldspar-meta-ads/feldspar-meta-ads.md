@@ -1,0 +1,25 @@
+# @saltcorn/feldspar-meta-ads
+
+> 标签: ads, facebook, feldspar, instagram, meta, saltcorn
+
+## 简介
+
+Meta ads: runs Facebook and Instagram ads for an agency's clients, from drafts a person approves to results next to spend.
+
+## 官网
+
+- 官网：https://github.com/saltcorn/feldspar-meta-ads#readme
+- 源码仓库：git+https://github.com/saltcorn/feldspar-meta-ads.git
+- npm 页面：https://www.npmjs.com/package/@saltcorn/feldspar-meta-ads
+
+## 历史版本号
+
+- 当前版本：0.1.0
+
+- 0.0.0-stage
+- 0.1.0
+
+## 获取地址
+
+- npm 安装：`npm install @saltcorn/feldspar-meta-ads`
+- npm registry：https://registry.npmjs.org/@saltcorn/feldspar-meta-ads

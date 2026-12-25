@@ -1,0 +1,30 @@
+# @rain13sad/dsh-mnemo-recall
+
+> 标签: agent-memory, context-injection, cordis, deepseek-harness, dsh, prompt-engineering, retrieval, typescript
+
+## 简介
+
+读侧：agent/pre-step 四路召回 + 4±1 槽位注入
+
+## 官网
+
+- 官网：https://github.com/Rain13Sad/bcf-mnemovault#readme
+- 源码仓库：git+https://github.com/Rain13Sad/bcf-mnemovault.git
+- npm 页面：https://www.npmjs.com/package/@rain13sad/dsh-mnemo-recall
+
+## 历史版本号
+
+- 当前版本：0.5.3
+
+- 0.0.0-stage
+- 0.2.0
+- 0.3.1
+- 0.4.0
+- 0.5.0
+- 0.5.2
+- 0.5.3
+
+## 获取地址
+
+- npm 安装：`npm install @rain13sad/dsh-mnemo-recall`
+- npm registry：https://registry.npmjs.org/@rain13sad/dsh-mnemo-recall

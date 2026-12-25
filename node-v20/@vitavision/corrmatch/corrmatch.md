@@ -1,0 +1,30 @@
+# @vitavision/corrmatch
+
+> 标签: JavaScript
+
+## 简介
+
+WebAssembly bindings for the corrmatch template matching library
+
+## 官网
+
+- 官网：https://vitalyvorobyev.github.io/corrmatch-rs/
+- 源码仓库：git+https://github.com/VitalyVorobyev/corrmatch-rs.git
+- npm 页面：https://www.npmjs.com/package/@vitavision/corrmatch
+
+## 历史版本号
+
+- 当前版本：0.4.1
+
+- 0.0.0-stage
+- 0.2.6
+- 0.2.6-rc.0
+- 0.3.0
+- 0.3.1
+- 0.4.0
+- 0.4.1
+
+## 获取地址
+
+- npm 安装：`npm install @vitavision/corrmatch`
+- npm registry：https://registry.npmjs.org/@vitavision/corrmatch

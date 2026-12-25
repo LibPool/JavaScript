@@ -1,0 +1,31 @@
+# observability-toolkit-redaction-rules
+
+> 标签: JavaScript
+
+## 简介
+
+The built-in redaction rules shared by observability-toolkit, its Workers, the OTLP Collector's generator and the hooks
+
+## 官网
+
+- 官网：https://github.com/integritystudio/observability-toolkit#readme
+- 源码仓库：git+https://github.com/integritystudio/observability-toolkit.git
+- npm 页面：https://www.npmjs.com/package/observability-toolkit-redaction-rules
+
+## 历史版本号
+
+- 当前版本：0.2.6
+
+- 0.0.0-stage
+- 0.1.0
+- 0.2.0
+- 0.2.1
+- 0.2.2
+- 0.2.3
+- 0.2.5
+- 0.2.6
+
+## 获取地址
+
+- npm 安装：`npm install observability-toolkit-redaction-rules`
+- npm registry：https://registry.npmjs.org/observability-toolkit-redaction-rules

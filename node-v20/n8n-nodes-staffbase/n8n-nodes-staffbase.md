@@ -1,0 +1,27 @@
+# n8n-nodes-staffbase
+
+> 标签: employee-app, intranet, n8n, n8n-community-node-package, staffbase
+
+## 简介
+
+n8n community node for the Staffbase API: news posts, channels, users and comments
+
+## 官网
+
+- 官网：https://github.com/JASP-eu/n8n-nodes-staffbase#readme
+- 源码仓库：git+https://github.com/JASP-eu/n8n-nodes-staffbase.git
+- npm 页面：https://www.npmjs.com/package/n8n-nodes-staffbase
+
+## 历史版本号
+
+- 当前版本：0.1.2
+
+- 0.0.0-stage
+- 0.1.0
+- 0.1.1
+- 0.1.2
+
+## 获取地址
+
+- npm 安装：`npm install n8n-nodes-staffbase`
+- npm registry：https://registry.npmjs.org/n8n-nodes-staffbase

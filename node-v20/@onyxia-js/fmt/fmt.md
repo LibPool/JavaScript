@@ -1,0 +1,27 @@
+# @onyxia-js/fmt
+
+> 标签: JavaScript
+
+## 简介
+
+Rust formatter CLI for JavaScript, TypeScript, and TSRX
+
+## 官网
+
+- 官网：https://github.com/onyxia-js/fmt#readme
+- 源码仓库：git+https://github.com/onyxia-js/fmt.git
+- npm 页面：https://www.npmjs.com/package/@onyxia-js/fmt
+
+## 历史版本号
+
+- 当前版本：0.5.0
+
+- 0.0.0-stage
+- 0.4.0
+- 0.5.0
+
+## 获取地址
+
+- npm 安装：`npm install @onyxia-js/fmt`
+- npm registry：https://registry.npmjs.org/@onyxia-js/fmt
+- Node 要求：>=20

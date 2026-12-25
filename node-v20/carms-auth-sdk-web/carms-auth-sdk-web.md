@@ -1,0 +1,29 @@
+# carms-auth-sdk-web
+
+> 标签: JavaScript
+
+## 简介
+
+Browser SDK for CARMS v2 enrollment and customer authorization.
+
+## 官网
+
+- 官网：https://github.com/CloudSpaceLab/kyc_sdk#readme
+- 源码仓库：git+https://github.com/CloudSpaceLab/kyc_sdk.git
+- npm 页面：https://www.npmjs.com/package/carms-auth-sdk-web
+
+## 历史版本号
+
+- 当前版本：0.4.0
+
+- 0.0.0-stage
+- 0.1.0
+- 0.2.0
+- 0.3.0
+- 0.4.0
+
+## 获取地址
+
+- npm 安装：`npm install carms-auth-sdk-web`
+- npm registry：https://registry.npmjs.org/carms-auth-sdk-web
+- Node 要求：>=20

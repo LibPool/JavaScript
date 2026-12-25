@@ -1,0 +1,27 @@
+# @wangpkg/linux-ia32
+
+> 标签: JavaScript
+
+## 简介
+
+The linux-ia32 (linux-386) binary for wangpkg.
+
+## 官网
+
+- 源码仓库：git+https://github.com/startracex/wangpkg.git
+- npm 页面：https://www.npmjs.com/package/@wangpkg/linux-ia32
+
+## 历史版本号
+
+- 当前版本：0.4.0
+
+- 0.0.0-stage
+- 0.1.0
+- 0.2.0
+- 0.3.0
+- 0.4.0
+
+## 获取地址
+
+- npm 安装：`npm install @wangpkg/linux-ia32`
+- npm registry：https://registry.npmjs.org/@wangpkg/linux-ia32

@@ -1,0 +1,26 @@
+# conz-fde
+
+> 标签: pi-package, skills
+
+## 简介
+
+Install and update Conz FDE skills for coding agents and review third-party skills with Skill Guard.
+
+## 官网
+
+- 官网：https://github.com/conzchung/conz-fde#readme
+- 源码仓库：git+https://github.com/conzchung/conz-fde.git
+- npm 页面：https://www.npmjs.com/package/conz-fde
+
+## 历史版本号
+
+- 当前版本：0.6.0
+
+- 0.0.0-stage
+- 0.6.0
+
+## 获取地址
+
+- npm 安装：`npm install conz-fde`
+- npm registry：https://registry.npmjs.org/conz-fde
+- Node 要求：>=22.20.0

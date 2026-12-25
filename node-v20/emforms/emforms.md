@@ -1,0 +1,26 @@
+# emforms
+
+> 标签: astro-component, emdash, emdash-plugin, forms, surveys
+
+## 简介
+
+Forms, surveys and analytics for EmDash (free, MIT).
+
+## 官网
+
+- 官网：https://github.com/aaharidy/emforms/tree/main/packages/emforms#readme
+- 源码仓库：git+https://github.com/aaharidy/emforms.git
+- npm 页面：https://www.npmjs.com/package/emforms
+
+## 历史版本号
+
+- 当前版本：1.0.1
+
+- 0.0.0-stage
+- 1.0.0
+- 1.0.1
+
+## 获取地址
+
+- npm 安装：`npm install emforms`
+- npm registry：https://registry.npmjs.org/emforms
